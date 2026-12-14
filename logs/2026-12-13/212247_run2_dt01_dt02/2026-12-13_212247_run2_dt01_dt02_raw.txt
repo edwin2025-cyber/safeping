@@ -1,0 +1,45 @@
+# label run2_dt01_dt02  fob COM15  relay none
+2026-12-13 21:22:47.800 INFO  FOB connected on COM15
+2026-12-13 21:22:48.382 FOB   SafePing Fob FOB-001 firmware 2026.12.13b
+2026-12-13 21:22:48.382 FOB   MicroPython 1.27.0
+2026-12-13 21:22:48.383 FOB   Reset cause: 1 power_on
+2026-12-13 21:22:48.383 FOB   Press record: RTC memory, kept through a crash
+2026-12-13 21:22:48.383 FOB   LoRa fallback on: CS 26 RST 6
+2026-12-13 21:22:48.384 FOB   Button: soft interrupt
+2026-12-13 21:22:48.385 FOB   GPS on
+2026-12-13 21:22:48.394 FOB   Sensors: pressure on, battery gauge on
+2026-12-13 21:22:48.395 FOB   LoRa acks: signed, waiting up to 1000 ms, up to 3 tries
+2026-12-13 21:22:48.649 FOB   WiFi path: p35528d1.ala.us-east-1.emqxsl.com:8883 TLS on, budget 5000 ms (join 3000 ms, ack 2000 ms)
+2026-12-13 21:22:52.175 FOB   WiFi connected
+2026-12-13 21:22:52.236 FOB   clock set by NTP, year 2026
+2026-12-13 21:22:52.359 FOB   SELF_CHECK key=ok counter=ok lora=ok gps=ok battery=ok pressure=ok wifi=ok reset=power_on fw=2026.12.13b
+2026-12-13 21:22:53.614 FOB   COUNTER_JUMP from=958 to=966 rtc=- queue=0
+2026-12-13 21:22:53.858 FOB   SAFEPING_MSG {"wifi": 1, "ctr": 967, "ts": 1797218572, "v": 1, "id": "FOB-001", "type": "BOOT", "sig": "de1a13c0b2c9c7fda95a666e58ad841d2c6c61a3d578ffc61937b26c0fd346a0", "fw": "2026.12.13b", "rst": 1, "bat": 100, "fail": 0}
+2026-12-13 21:22:54.848 FOB   sent BOOT ctr 967 over WiFi, confirmed by the server
+2026-12-13 21:22:54.849 FOB   SEND_RESULT ctr=967 kind=BOOT path=wifi result=confirmed ms=991 reason=-
+2026-12-13 21:22:54.849 FOB   BOOT report confirmed
+2026-12-13 21:23:05.913 FOB   >>> [VIBRATE: one]
+2026-12-13 21:23:08.233 FOB   no GPS fix, sending without a location
+2026-12-13 21:23:08.235 FOB   SAFEPING_MSG {"type": "SUSPICIOUS", "p": 98683, "bat": 100, "sig": "526c0683d3f7e20ef33e2cdb7636bbeb23b1238076865e89b807b89dd8113f34", "t": 2207, "ctr": 968, "ts": 1797218586, "v": 1, "id": "FOB-001"}
+2026-12-13 21:23:09.304 FOB   sent SUSPICIOUS ctr 968 over WiFi, confirmed by the server
+2026-12-13 21:23:09.305 FOB   SEND_RESULT ctr=968 kind=SUSPICIOUS path=wifi result=confirmed ms=1387 reason=-
+2026-12-13 21:23:09.306 FOB   HELP_LISTEN ctr=968 kind=SUSPICIOUS ms=120000
+2026-12-13 21:23:09.310 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:23:17.663 FOB   >>> [VIBRATE: one]
+2026-12-13 21:23:19.672 FOB   HELP_LISTEN_END reason=send
+2026-12-13 21:23:20.024 FOB   no GPS fix, sending without a location
+2026-12-13 21:23:20.025 FOB   SAFEPING_MSG {"type": "SUSPICIOUS", "p": 98679, "bat": 100, "sig": "a0d6b9cdade3e4e6ca6d7ade29911b1880d11c6ed37a2d52b3ad58134920c8de", "t": 2203, "ctr": 969, "ts": 1797218598, "v": 1, "id": "FOB-001"}
+2026-12-13 21:23:21.180 FOB   sent SUSPICIOUS ctr 969 over WiFi, confirmed by the server
+2026-12-13 21:23:21.181 FOB   SEND_RESULT ctr=969 kind=SUSPICIOUS path=wifi result=confirmed ms=1516 reason=-
+2026-12-13 21:23:21.182 FOB   HELP_LISTEN ctr=969 kind=SUSPICIOUS ms=120000
+2026-12-13 21:23:21.185 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:23:30.926 FOB   HELP_LISTEN_END reason=send
+2026-12-13 21:23:31.304 FOB   no GPS fix, sending without a location
+2026-12-13 21:23:31.306 FOB   SAFEPING_MSG {"type": "STATUS", "p": 98679, "bat": 100, "sig": "4232689c56f6341a6a721367ae278a8edf7cc345fb719f8796ff5860a24a15d2", "t": 2201, "ctr": 970, "ts": 1797218610, "v": 1, "id": "FOB-001"}
+2026-12-13 21:23:32.342 FOB   sent STATUS ctr 970 over WiFi, confirmed by the server
+2026-12-13 21:23:32.343 FOB   SEND_RESULT ctr=970 kind=STATUS path=wifi result=confirmed ms=1423 reason=-
+2026-12-13 21:23:32.345 FOB   HELP_LISTEN again for ctr 968,969
+2026-12-13 21:23:32.349 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:25:09.319 FOB   HELP_TIMEOUT ctr=968 ms=120000
+2026-12-13 21:25:21.196 FOB   HELP_TIMEOUT ctr=969 ms=120000
+2026-12-13 21:25:21.202 FOB   HELP_LISTEN_END reason=done

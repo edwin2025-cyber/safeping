@@ -80,7 +80,7 @@ import pressrec                      # a press kept in RTC memory through a cras
 import counterfile                   # counter.txt written through a .tmp file (counterfile.py)
 import msgsign                       # the signing string, shared with the Reference board (msgsign.py)
 
-FW_VERSION = "2026.11.15a"           # sent in the BOOT report. Change it when main.py changes.
+FW_VERSION = "2026.12.13b"           # sent in the BOOT report. Change it when main.py changes.
 
 # Survey mode only. The Fob runs without them (survey mode then stays off).
 try:
@@ -274,11 +274,11 @@ OFF = (0, 0, 0)
 # different without looking, because SILENT has no light.
 PATTERNS = {
     "tick": [(1, PRESS_TICK_MS)],
-    "short": [(1, 150)],
-    "one": [(1, 300)],
-    "ok": [(1, 250), (0, 150), (1, 250)],      # sent: two medium buzzes
-    "fail": [(1, 1200)],                        # not sent: one long buzz
-    "help": [(1, 400), (0, 400), (1, 400), (0, 400), (1, 400)],   # help is coming: three slow pulses
+    "short": [(1, 500)],                        # hold registered (SILENT)
+    "one": [(1, 600)],                          # SUSPICIOUS window starts
+    "ok": [(1, 600), (0, 500), (1, 600)],       # sent: two long buzzes
+    "fail": [(1, 1600)],                        # not sent: one very long buzz
+    "help": [(1, 600), (0, 500), (1, 600), (0, 500), (1, 600)],   # help is coming: three buzzes
 }
 if STATUS_SUCCESS_PATTERN not in PATTERNS:
     STATUS_SUCCESS_PATTERN = "ok"
@@ -990,7 +990,7 @@ class Motor:
     With the motor off, the same send worked. Motor and radio share the 3V3 supply."""
 
     def __init__(self):
-        self.pwm = PWM(Pin(MOTOR_PIN), freq=MOTOR_FREQ, duty_u16=0)
+        self.pin = Pin(MOTOR_PIN, Pin.OUT, value=0)   # plain on/off: PWM on GPIO 3 was unreliable on the C5
         self.on_duty = 65535 * max(0, min(100, MOTOR_STRENGTH)) // 100
         self.queue = []
         self.level = 0
@@ -1001,10 +1001,7 @@ class Motor:
         self.shown = False
 
     def _duty(self, value):
-        if hasattr(self.pwm, "duty_u16"):
-            self.pwm.duty_u16(value)
-        else:
-            self.pwm.duty(value // 64)
+        self.pin.value(1 if value else 0)
 
     def _write(self, on, now):
         if on:
@@ -1650,7 +1647,7 @@ class Fob:
 
     # --- help is coming (helplisten.py) ---
     def help_step(self, now):
-        if self.help is None:
+        if self.help is None or self.motor.busy():
             return
         self.help.step(now, can_send=not self.motor.busy())
         if self.queue_dirty and not self.help.active():

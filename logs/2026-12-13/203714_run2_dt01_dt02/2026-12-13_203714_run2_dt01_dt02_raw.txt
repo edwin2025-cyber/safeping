@@ -1,0 +1,66 @@
+# label run2_dt01_dt02  fob COM15  relay none
+2026-12-13 20:37:14.401 INFO  FOB connected on COM15
+2026-12-13 20:37:23.737 INFO  Fob disconnected, retrying quietly
+2026-12-13 20:37:25.739 INFO  Fob reconnected
+2026-12-13 20:37:30.073 FOB   SafePing Fob FOB-001 firmware 2026.11.15a
+2026-12-13 20:37:30.073 FOB   MicroPython 1.27.0
+2026-12-13 20:37:30.074 FOB   Reset cause: 1 power_on
+2026-12-13 20:37:30.074 FOB   Press record: RTC memory, kept through a crash
+2026-12-13 20:37:30.074 FOB   LoRa fallback on: CS 26 RST 6
+2026-12-13 20:37:30.075 FOB   Button: soft interrupt
+2026-12-13 20:37:30.076 FOB   GPS on
+2026-12-13 20:37:30.087 FOB   Sensors: pressure on, battery gauge on
+2026-12-13 20:37:30.089 FOB   LoRa acks: signed, waiting up to 1000 ms, up to 3 tries
+2026-12-13 20:37:30.343 FOB   WiFi path: p35528d1.ala.us-east-1.emqxsl.com:8883 TLS on, budget 5000 ms (join 3000 ms, ack 2000 ms)
+2026-12-13 20:37:32.183 FOB   WiFi connected
+2026-12-13 20:37:32.398 FOB   clock set by NTP, year 2026
+2026-12-13 20:37:32.521 FOB   SELF_CHECK key=ok counter=ok lora=ok gps=ok battery=ok pressure=ok wifi=ok reset=power_on fw=2026.11.15a
+2026-12-13 20:37:35.240 FOB   COUNTER_JUMP from=870 to=878 rtc=- queue=0
+2026-12-13 20:37:35.334 FOB   SAFEPING_MSG {"wifi": 1, "ctr": 879, "ts": 1797215854, "v": 1, "id": "FOB-001", "type": "BOOT", "sig": "8a3fd1aa6ae7e531bbd356520abf65faa5c7bf63f3b338709018d67d895aea33", "fw": "2026.11.15a", "rst": 1, "bat": 100, "fail": 0}
+2026-12-13 20:37:36.604 FOB   sent BOOT ctr 879 over WiFi, confirmed by the server
+2026-12-13 20:37:36.606 FOB   SEND_RESULT ctr=879 kind=BOOT path=wifi result=confirmed ms=1271 reason=-
+2026-12-13 20:37:36.606 FOB   BOOT report confirmed
+2026-12-13 20:40:08.620 FOB   no GPS fix, sending without a location
+2026-12-13 20:40:08.622 FOB   SAFEPING_MSG {"type": "STATUS", "p": 98799, "bat": 100, "sig": "903e89f7c931ab3d6b7b2a0f372ddf8849aaa8f33e2914bd6340df59476d63a5", "t": 2296, "ctr": 880, "ts": 1797216008, "v": 1, "id": "FOB-001"}
+2026-12-13 20:40:10.135 FOB   sent STATUS ctr 880 over WiFi, confirmed by the server
+2026-12-13 20:40:10.137 FOB   SEND_RESULT ctr=880 kind=STATUS path=wifi result=confirmed ms=1679 reason=-
+2026-12-13 20:40:10.141 FOB   >>> [VIBRATE: ok]
+2026-12-13 20:40:22.890 FOB   >>> [VIBRATE: one]
+2026-12-13 20:40:25.071 FOB   no GPS fix, sending without a location
+2026-12-13 20:40:25.073 FOB   SAFEPING_MSG {"type": "SUSPICIOUS", "p": 98800, "bat": 100, "sig": "614ddf260e0b6a41352050cd06cae16ab5cc5eb92797c363f2eaec726fbe0101", "t": 2297, "ctr": 881, "ts": 1797216024, "v": 1, "id": "FOB-001"}
+2026-12-13 20:40:26.087 FOB   sent SUSPICIOUS ctr 881 over WiFi, confirmed by the server
+2026-12-13 20:40:26.088 FOB   SEND_RESULT ctr=881 kind=SUSPICIOUS path=wifi result=confirmed ms=1211 reason=-
+2026-12-13 20:40:26.089 FOB   HELP_LISTEN ctr=881 kind=SUSPICIOUS ms=120000
+2026-12-13 20:40:26.093 FOB   >>> [VIBRATE: ok]
+2026-12-13 20:41:26.131 FOB   HELP_RECEIVED ctr=881 ms_after_confirm=60039
+2026-12-13 20:41:26.138 FOB   HELP_LISTEN_END reason=done
+2026-12-13 20:41:26.141 FOB   >>> [VIBRATE: help]
+2026-12-13 20:41:51.843 FOB   >>> [VIBRATE: one]
+2026-12-13 20:41:54.070 FOB   no GPS fix, sending without a location
+2026-12-13 20:41:54.072 FOB   SAFEPING_MSG {"type": "SUSPICIOUS", "p": 98796, "bat": 100, "sig": "4e19be883206f437b2638fec40ac57665776d4f6f5799e5d5747f37d65198a6f", "t": 2277, "ctr": 882, "ts": 1797216113, "v": 1, "id": "FOB-001"}
+2026-12-13 20:41:58.915 FOB   WiFi send failed at publish: -116
+2026-12-13 20:41:58.915 FOB   falling back to LoRa: connect_failed
+2026-12-13 20:41:58.916 FOB   WiFi problem: the broker could not be reached or refused the connection or login: -116
+2026-12-13 20:42:00.743 FOB   LoRa failed: the radio never finished sending (timeout)
+2026-12-13 20:42:00.744 FOB   LoRa check: version 0x12, mode 0x81
+2026-12-13 20:42:00.744 FOB   LoRa: setting the radio up again and trying once more
+2026-12-13 20:42:02.413 FOB   LoRa failed: the radio never finished sending (timeout)
+2026-12-13 20:42:02.414 FOB   LoRa check: version 0x12, mode 0x81
+2026-12-13 20:42:02.415 FOB   NOT SENT SUSPICIOUS ctr 882
+2026-12-13 20:42:02.416 FOB   SEND_RESULT ctr=882 kind=SUSPICIOUS path=none result=failed ms=8566 reason=connect_failed
+2026-12-13 20:42:02.418 FOB   RETRY_QUEUED ctr=882 kind=SUSPICIOUS reason=connect_failed queue=1 dropped=-
+2026-12-13 20:42:02.703 FOB   >>> [VIBRATE: fail]
+2026-12-13 20:42:32.425 FOB   RETRY_TRY ctr=882 kind=SUSPICIOUS try=1 age_s=30
+2026-12-13 20:42:33.705 FOB   sent SUSPICIOUS ctr 882 over WiFi, confirmed by the server
+2026-12-13 20:42:33.706 FOB   SEND_RESULT ctr=882 kind=SUSPICIOUS path=wifi result=confirmed ms=1282 reason=- try=1
+2026-12-13 20:42:33.707 FOB   HELP_LISTEN ctr=882 kind=SUSPICIOUS ms=120000
+2026-12-13 20:42:33.709 FOB   RETRY_DONE ctr=882 kind=SUSPICIOUS try=1 path=wifi reason=-
+2026-12-13 20:42:33.712 FOB   >>> [VIBRATE: ok]
+2026-12-13 20:44:33.720 FOB   HELP_TIMEOUT ctr=882 ms=120000
+2026-12-13 20:44:33.726 FOB   HELP_LISTEN_END reason=done
+2026-12-13 20:45:47.962 FOB   no GPS fix, sending without a location
+2026-12-13 20:45:47.963 FOB   SAFEPING_MSG {"type": "MEDICAL", "p": 98782, "bat": 100, "sig": "bdf90edf5c8c240daea8b5e61436e073fbb2c04fea0aeb6209bd76d64e38c661", "t": 2190, "ctr": 883, "ts": 1797216347, "v": 1, "id": "FOB-001"}
+2026-12-13 20:45:49.218 FOB   sent MEDICAL ctr 883 over WiFi, confirmed by the server
+2026-12-13 20:45:49.219 FOB   SEND_RESULT ctr=883 kind=MEDICAL path=wifi result=confirmed ms=1558 reason=-
+2026-12-13 20:45:49.220 FOB   HELP_LISTEN ctr=883 kind=MEDICAL ms=120000
+2026-12-13 20:45:49.224 FOB   >>> [VIBRATE: ok]

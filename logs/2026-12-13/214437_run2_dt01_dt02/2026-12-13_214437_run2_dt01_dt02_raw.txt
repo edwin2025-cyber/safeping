@@ -1,0 +1,546 @@
+# label run2_dt01_dt02  fob COM15  relay none
+2026-12-13 21:44:37.391 INFO  FOB connected on COM15
+2026-12-13 21:44:37.486 FOB   sent BOOT ctr 1075 over WiFi, confirmed by the server
+2026-12-13 21:44:37.487 FOB   SEND_RESULT ctr=1075 kind=BOOT path=wifi result=confirmed ms=1239 reason=-
+2026-12-13 21:44:37.488 FOB   BOOT report confirmed
+2026-12-13 21:44:42.574 FOB   no GPS fix, sending without a location
+2026-12-13 21:44:42.575 FOB   SAFEPING_MSG {"type": "STATUS", "p": 98688, "bat": 100, "sig": "d33301f1e8e6f514269d04f43b65056456c90bcda6e7df8ce28b1885d689b817", "t": 2077, "ctr": 1076, "ts": 1797219881, "v": 1, "id": "FOB-001"}
+2026-12-13 21:44:43.851 FOB   sent STATUS ctr 1076 over WiFi, confirmed by the server
+2026-12-13 21:44:43.852 FOB   SEND_RESULT ctr=1076 kind=STATUS path=wifi result=confirmed ms=1518 reason=-
+2026-12-13 21:44:43.856 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:44:51.624 FOB   no GPS fix, sending without a location
+2026-12-13 21:44:51.626 FOB   SAFEPING_MSG {"type": "STATUS", "p": 98689, "bat": 100, "sig": "5129533076a603f5281d2ba9ffa4c8c6f4c7648936e93394188a59b68badb03c", "t": 2076, "ctr": 1077, "ts": 1797219890, "v": 1, "id": "FOB-001"}
+2026-12-13 21:44:52.948 FOB   sent STATUS ctr 1077 over WiFi, confirmed by the server
+2026-12-13 21:44:52.949 FOB   SEND_RESULT ctr=1077 kind=STATUS path=wifi result=confirmed ms=1594 reason=-
+2026-12-13 21:44:52.952 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:45:00.894 FOB   no GPS fix, sending without a location
+2026-12-13 21:45:00.895 FOB   SAFEPING_MSG {"type": "STATUS", "p": 98690, "bat": 100, "sig": "33c3b8904aa6d4636871d0f41d4b487a7b2083857e753ec64a2d826bac5e1624", "t": 2075, "ctr": 1078, "ts": 1797219900, "v": 1, "id": "FOB-001"}
+2026-12-13 21:45:01.988 FOB   sent STATUS ctr 1078 over WiFi, confirmed by the server
+2026-12-13 21:45:01.990 FOB   SEND_RESULT ctr=1078 kind=STATUS path=wifi result=confirmed ms=1387 reason=-
+2026-12-13 21:45:01.993 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:45:10.154 FOB   no GPS fix, sending without a location
+2026-12-13 21:45:10.156 FOB   SAFEPING_MSG {"type": "STATUS", "p": 98690, "bat": 100, "sig": "755938f8ca3f7f2c6ca4ee37a96d939b530f0d3af3fd595f1f84c5e2608ed30b", "t": 2074, "ctr": 1079, "ts": 1797219909, "v": 1, "id": "FOB-001"}
+2026-12-13 21:45:11.277 FOB   sent STATUS ctr 1079 over WiFi, confirmed by the server
+2026-12-13 21:45:11.278 FOB   SEND_RESULT ctr=1079 kind=STATUS path=wifi result=confirmed ms=1440 reason=-
+2026-12-13 21:45:11.282 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:45:20.893 FOB   no GPS fix, sending without a location
+2026-12-13 21:45:20.895 FOB   SAFEPING_MSG {"type": "STATUS", "p": 98691, "bat": 100, "sig": "496cd1f69fe2d5b8ea3c2b3b473616a687d438984c8acfb64ab8ee4e827b880c", "t": 2072, "ctr": 1080, "ts": 1797219920, "v": 1, "id": "FOB-001"}
+2026-12-13 21:45:22.130 FOB   sent STATUS ctr 1080 over WiFi, confirmed by the server
+2026-12-13 21:45:22.131 FOB   SEND_RESULT ctr=1080 kind=STATUS path=wifi result=confirmed ms=1578 reason=-
+2026-12-13 21:45:22.135 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:45:31.884 FOB   no GPS fix, sending without a location
+2026-12-13 21:45:31.886 FOB   SAFEPING_MSG {"type": "STATUS", "p": 98688, "bat": 100, "sig": "7db8a68c1086b406a6ae5760ecbd551136cccb3bf1b36fd55d1ec2a0f77eaa91", "t": 2068, "ctr": 1081, "ts": 1797219931, "v": 1, "id": "FOB-001"}
+2026-12-13 21:45:32.986 FOB   sent STATUS ctr 1081 over WiFi, confirmed by the server
+2026-12-13 21:45:32.987 FOB   SEND_RESULT ctr=1081 kind=STATUS path=wifi result=confirmed ms=1477 reason=-
+2026-12-13 21:45:32.991 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:45:40.774 FOB   no GPS fix, sending without a location
+2026-12-13 21:45:40.776 FOB   SAFEPING_MSG {"type": "STATUS", "p": 98690, "bat": 100, "sig": "61b09d3ebdd73282c16d1875fa1ba801917bab63844210d954680a75ba8aeac3", "t": 2068, "ctr": 1082, "ts": 1797219939, "v": 1, "id": "FOB-001"}
+2026-12-13 21:45:41.896 FOB   sent STATUS ctr 1082 over WiFi, confirmed by the server
+2026-12-13 21:45:41.897 FOB   SEND_RESULT ctr=1082 kind=STATUS path=wifi result=confirmed ms=1530 reason=-
+2026-12-13 21:45:41.901 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:45:47.073 FOB   no GPS fix, sending without a location
+2026-12-13 21:45:47.075 FOB   SAFEPING_MSG {"type": "STATUS", "p": 98688, "bat": 100, "sig": "1123adf0c0664f0428a8db6a837ce469dfd8e13d90c07984b4cbc06d843b2c9d", "t": 2064, "ctr": 1083, "ts": 1797219946, "v": 1, "id": "FOB-001"}
+2026-12-13 21:45:48.348 FOB   sent STATUS ctr 1083 over WiFi, confirmed by the server
+2026-12-13 21:45:48.349 FOB   SEND_RESULT ctr=1083 kind=STATUS path=wifi result=confirmed ms=1698 reason=-
+2026-12-13 21:45:48.353 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:45:56.228 FOB   >>> [VIBRATE: one]
+2026-12-13 21:45:58.714 FOB   no GPS fix, sending without a location
+2026-12-13 21:45:58.716 FOB   SAFEPING_MSG {"type": "SUSPICIOUS", "p": 98690, "bat": 100, "sig": "361576143823a1ec81a3e473932d6f11dfc6ececdd91e18e0e12940cce1b1c8d", "t": 2059, "ctr": 1084, "ts": 1797219957, "v": 1, "id": "FOB-001"}
+2026-12-13 21:45:59.915 FOB   sent SUSPICIOUS ctr 1084 over WiFi, confirmed by the server
+2026-12-13 21:45:59.917 FOB   SEND_RESULT ctr=1084 kind=SUSPICIOUS path=wifi result=confirmed ms=1681 reason=-
+2026-12-13 21:45:59.921 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:46:12.683 FOB   no GPS fix, sending without a location
+2026-12-13 21:46:12.685 FOB   SAFEPING_MSG {"type": "MEDICAL", "p": 98689, "bat": 100, "sig": "6b53ba6ebb818d72ce126700ef7c94b5dd4340ad406a97d74a3287ecb76da144", "t": 2053, "ctr": 1085, "ts": 1797219971, "v": 1, "id": "FOB-001"}
+2026-12-13 21:46:13.970 FOB   sent MEDICAL ctr 1085 over WiFi, confirmed by the server
+2026-12-13 21:46:13.972 FOB   SEND_RESULT ctr=1085 kind=MEDICAL path=wifi result=confirmed ms=1761 reason=-
+2026-12-13 21:46:13.975 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:46:23.753 FOB   no GPS fix, sending without a location
+2026-12-13 21:46:23.755 FOB   SAFEPING_MSG {"type": "STATUS", "p": 98696, "bat": 100, "sig": "8f6d629684a5672ade75ce528c97447f2f980f36c3fc4817a2dce81d722f18d7", "t": 2052, "ctr": 1086, "ts": 1797219982, "v": 1, "id": "FOB-001"}
+2026-12-13 21:46:25.108 FOB   sent STATUS ctr 1086 over WiFi, confirmed by the server
+2026-12-13 21:46:25.109 FOB   SEND_RESULT ctr=1086 kind=STATUS path=wifi result=confirmed ms=2795 reason=-
+2026-12-13 21:46:25.113 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:46:34.883 FOB   no GPS fix, sending without a location
+2026-12-13 21:46:34.885 FOB   SAFEPING_MSG {"type": "STATUS", "p": 98689, "bat": 100, "sig": "22822cc1754f49fa5f9731c91db4cbbba6e8f7fefa76fcf59ea6e12a97acf301", "t": 2049, "ctr": 1087, "ts": 1797219994, "v": 1, "id": "FOB-001"}
+2026-12-13 21:46:36.145 FOB   sent STATUS ctr 1087 over WiFi, confirmed by the server
+2026-12-13 21:46:36.146 FOB   SEND_RESULT ctr=1087 kind=STATUS path=wifi result=confirmed ms=1413 reason=-
+2026-12-13 21:46:36.150 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:46:42.962 FOB   no GPS fix, sending without a location
+2026-12-13 21:46:42.965 FOB   SAFEPING_MSG {"type": "STATUS", "p": 98692, "bat": 100, "sig": "24eee6ac1bda0fbc2938bbd36efe8aae22b63a543b9f2df77d2bec5747c24e18", "t": 2047, "ctr": 1088, "ts": 1797220002, "v": 1, "id": "FOB-001"}
+2026-12-13 21:46:44.358 FOB   sent STATUS ctr 1088 over WiFi, confirmed by the server
+2026-12-13 21:46:44.360 FOB   SEND_RESULT ctr=1088 kind=STATUS path=wifi result=confirmed ms=1574 reason=-
+2026-12-13 21:46:44.363 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:46:55.306 FOB   no GPS fix, sending without a location
+2026-12-13 21:46:55.308 FOB   SAFEPING_MSG {"type": "STATUS", "p": 98690, "bat": 100, "sig": "8af70e9456382183c4822db07bef83f065fc162815e3d8522e50dff55940a2d0", "t": 2043, "ctr": 1089, "ts": 1797220014, "v": 1, "id": "FOB-001"}
+2026-12-13 21:46:56.357 FOB   sent STATUS ctr 1089 over WiFi, confirmed by the server
+2026-12-13 21:46:56.359 FOB   SEND_RESULT ctr=1089 kind=STATUS path=wifi result=confirmed ms=1257 reason=-
+2026-12-13 21:46:56.362 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:47:06.121 FOB   >>> [VIBRATE: one]
+2026-12-13 21:47:08.351 FOB   no GPS fix, sending without a location
+2026-12-13 21:47:08.353 FOB   SAFEPING_MSG {"type": "SUSPICIOUS", "p": 98689, "bat": 100, "sig": "1819c99698ff2fe0b530d19d576d9ad01571ec44c4455c8f9420ef4188094ea4", "t": 2042, "ctr": 1090, "ts": 1797220027, "v": 1, "id": "FOB-001"}
+2026-12-13 21:47:09.362 FOB   sent SUSPICIOUS ctr 1090 over WiFi, confirmed by the server
+2026-12-13 21:47:09.363 FOB   SEND_RESULT ctr=1090 kind=SUSPICIOUS path=wifi result=confirmed ms=1235 reason=-
+2026-12-13 21:47:09.367 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:47:15.981 FOB   no GPS fix, sending without a location
+2026-12-13 21:47:15.986 FOB   SAFEPING_MSG {"type": "STATUS", "p": 98695, "bat": 100, "sig": "bc57ffe2162175cd2f7cee52991709c77bf9975faeab55fda57aa681b6dbbf13", "t": 2043, "ctr": 1091, "ts": 1797220035, "v": 1, "id": "FOB-001"}
+2026-12-13 21:47:17.002 FOB   sent STATUS ctr 1091 over WiFi, confirmed by the server
+2026-12-13 21:47:17.003 FOB   SEND_RESULT ctr=1091 kind=STATUS path=wifi result=confirmed ms=1285 reason=-
+2026-12-13 21:47:17.009 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:47:23.552 FOB   >>> [VIBRATE: one]
+2026-12-13 21:47:25.840 FOB   no GPS fix, sending without a location
+2026-12-13 21:47:25.841 FOB   SAFEPING_MSG {"type": "SUSPICIOUS", "p": 98692, "bat": 100, "sig": "33c8a3ead27fac6640b015d5f095f856b5691a11f2883c4bbd102c6d8c71f82a", "t": 2045, "ctr": 1092, "ts": 1797220044, "v": 1, "id": "FOB-001"}
+2026-12-13 21:47:27.055 FOB   sent SUSPICIOUS ctr 1092 over WiFi, confirmed by the server
+2026-12-13 21:47:27.056 FOB   SEND_RESULT ctr=1092 kind=SUSPICIOUS path=wifi result=confirmed ms=1505 reason=-
+2026-12-13 21:47:27.060 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:47:35.162 FOB   >>> [VIBRATE: one]
+2026-12-13 21:47:37.468 FOB   no GPS fix, sending without a location
+2026-12-13 21:47:37.470 FOB   SAFEPING_MSG {"type": "SUSPICIOUS", "p": 98692, "bat": 100, "sig": "af2d6cbf697c666196ef5a7be812f022a2d5ffcea21c41d5e01cb06092c97883", "t": 2044, "ctr": 1093, "ts": 1797220056, "v": 1, "id": "FOB-001"}
+2026-12-13 21:47:38.625 FOB   sent SUSPICIOUS ctr 1093 over WiFi, confirmed by the server
+2026-12-13 21:47:38.626 FOB   SEND_RESULT ctr=1093 kind=SUSPICIOUS path=wifi result=confirmed ms=1458 reason=-
+2026-12-13 21:47:38.630 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:47:47.213 FOB   >>> [VIBRATE: one]
+2026-12-13 21:47:49.548 FOB   no GPS fix, sending without a location
+2026-12-13 21:47:49.550 FOB   SAFEPING_MSG {"type": "SUSPICIOUS", "p": 98692, "bat": 100, "sig": "ca4136f93ac28a6fcb756e8ea41d0210030387d6f66e08ca6a9d06e0dc2c3676", "t": 2043, "ctr": 1094, "ts": 1797220068, "v": 1, "id": "FOB-001"}
+2026-12-13 21:47:50.585 FOB   sent SUSPICIOUS ctr 1094 over WiFi, confirmed by the server
+2026-12-13 21:47:50.586 FOB   SEND_RESULT ctr=1094 kind=SUSPICIOUS path=wifi result=confirmed ms=1371 reason=-
+2026-12-13 21:47:50.590 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:47:57.630 FOB   >>> [VIBRATE: one]
+2026-12-13 21:47:59.987 FOB   no GPS fix, sending without a location
+2026-12-13 21:47:59.988 FOB   SAFEPING_MSG {"type": "SUSPICIOUS", "p": 98695, "bat": 100, "sig": "02cb3f826bb29609abf0b49944bf69f9d7821c0483690de0db3d749d7228af2f", "t": 2042, "ctr": 1095, "ts": 1797220079, "v": 1, "id": "FOB-001"}
+2026-12-13 21:48:01.274 FOB   sent SUSPICIOUS ctr 1095 over WiFi, confirmed by the server
+2026-12-13 21:48:01.275 FOB   SEND_RESULT ctr=1095 kind=SUSPICIOUS path=wifi result=confirmed ms=1640 reason=-
+2026-12-13 21:48:01.279 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:48:09.464 FOB   >>> [VIBRATE: one]
+2026-12-13 21:48:12.071 FOB   
+2026-12-13 21:48:12.071 FOB   A fatal error occurred. The crash dump printed below may be used to help
+2026-12-13 21:48:12.071 FOB   determine what caused it. If you are not already running the most recent
+2026-12-13 21:48:12.071 FOB   version of MicroPython, consider upgrading. New versions often fix bugs.
+2026-12-13 21:48:12.071 FOB   
+2026-12-13 21:48:12.071 FOB   To learn more about how to debug and/or report this crash visit the wiki
+2026-12-13 21:48:12.071 FOB   page at: https://github.com/micropython/micropython/wiki/ESP32-debugging
+2026-12-13 21:48:12.071 FOB   
+2026-12-13 21:48:12.071 FOB   MPY version : v1.27.0 on 2026-02-04
+2026-12-13 21:48:12.071 FOB   IDF version : v5.5.1-dirty
+2026-12-13 21:48:12.071 FOB   Machine     : SparkFun Thing Plus ESP32-C5 with ESP32C5
+2026-12-13 21:48:12.071 FOB   
+2026-12-13 21:48:12.071 FOB   Guru Meditation Error: Core  0 panic'ed (Cache error).
+2026-12-13 21:48:12.071 FOB   Cache access error
+2026-12-13 21:48:12.071 FOB   
+2026-12-13 21:48:12.071 FOB   Core  0 register dump:
+2026-12-13 21:48:12.071 FOB   MEPC    : 0x40000344  RA      : 0x4002a382  SP      : 0x4082a9f0  GP      : 0x40810b84
+2026-12-13 21:48:12.071 FOB   TP      : 0x4082bb40  T0      : 0x4002ccb0  T1      : 0x400000e2  T2      : 0x3018e849
+2026-12-13 21:48:12.071 FOB   S0/FP   : 0x40812a84  S1      : 0x00000020  A0      : 0x40812aa4  A1      : 0x4081afe0
+2026-12-13 21:48:12.071 FOB   A2      : 0x00000001  A3      : 0x08088000  A4      : 0x600c8000  A5      : 0x40000344
+2026-12-13 21:48:12.071 FOB   A6      : 0x40812a84  A7      : 0x00000000  S2      : 0x408351c4  S3      : 0x421b1170
+2026-12-13 21:48:12.071 FOB   S4      : 0x4085ffe4  S5      : 0x00000004  S6      : 0x00000020  S7      : 0x003ca460
+2026-12-13 21:48:12.071 FOB   S8      : 0x421b10dc  S9      : 0x00000000  S10     : 0x00000004  S11     : 0x00000000
+2026-12-13 21:48:12.071 FOB   T3      : 0x00000014  T4      : 0x4081b000  T5      : 0x4081b000  T6      : 0x408141e4
+2026-12-13 21:48:12.071 FOB   MSTATUS : 0x00001881  MTVEC   : 0x40800003  MCAUSE  : 0x00000019  MTVAL   : 0x00000000
+2026-12-13 21:48:12.071 FOB   MHARTID : 0x00000000
+2026-12-13 21:48:12.071 FOB   
+2026-12-13 21:48:12.071 FOB   Stack memory:
+2026-12-13 21:48:12.071 FOB   4082a9f0: 0x408351c4 0x00000020 0x00000101 0x4002aad0 0x00060008 0x421b1040 0x00000001 0x40812a84
+2026-12-13 21:48:12.071 FOB   4082aa10: 0x421b103c 0x00000003 0x421b1040 0x00000020 0x00000004 0x00000000 0x421b10dc 0x00000460
+2026-12-13 21:48:12.071 FOB   4082aa30: 0x00000003 0x00000004 0x421b10dc 0x421b1020 0x00000004 0x001ca460 0x421b1040 0x4206997c
+2026-12-13 21:48:12.071 FOB   4082aa50: 0x00000004 0x421b1170 0x00000020 0x00000001 0x4204d408 0x421b1040 0x00000000 0x000001ca
+2026-12-13 21:48:12.071 FOB   4082aa70: 0x4082aafc 0x00000004 0x00000460 0x4204906a 0x42188d64 0x00000001 0x00000020 0x421b1170
+2026-12-13 21:48:12.071 FOB   4082aa90: 0x00000000 0x00000000 0xb0101c08 0x4204d018 0x4082ab00 0x40814000 0x00000000 0x00000000
+2026-12-13 21:48:12.071 FOB   4082aab0: 0x00000000 0x00000460 0x00000000 0x4082ad10 0x00000000 0x4204ce52 0x00000002 0x00000000
+2026-12-13 21:48:12.071 FOB   4082aad0: 0x00000000 0x00000000 0xd00ffc15 0x4204d3c6 0x421b10dc 0x00000447 0x4082ad10 0x10101c06
+2026-12-13 21:48:12.071 FOB   4082aaf0: 0x00000080 0x00000080 0x4085ffe4 0xd00ffc15 0x000001ca 0x0000044b 0x4082ac70 0x00000c80
+2026-12-13 21:48:12.071 FOB   4082ab10: 0x500ffc1c 0x4082ad98 0x00000001 0x00000000 0x00000000 0x00000000 0x00000000 0x4204e3b2
+2026-12-13 21:48:12.071 FOB   4082ab30: 0x4082abe4 0x00000000 0x00000000 0x00000000 0x00000000 0x4082ad10 0x000002af 0xa0206008
+2026-12-13 21:48:12.071 FOB   4082ab50: 0x00000000 0x00000000 0x600ffc00 0x20000000 0x00070006 0x001c0001 0x4204e3b2 0x4082abe4
+2026-12-13 21:48:12.071 FOB   4082ab70: 0xa0206008 0x4082ab00 0x000001ca 0x000002b3 0x4082abd0 0x421b1040 0x00000000 0x000003be
+2026-12-13 21:48:12.071 FOB   4082ab90: 0x421c3418 0x421e7c64 0x421e7cb1 0x0000000c 0x4082ad30 0x00000005 0x4082ad78 0x4082abf8
+2026-12-13 21:48:12.071 FOB   4082abb0: 0x421b10dc 0x4082ac70 0x421b10dc 0x4204f4f8 0x00000000 0x00000000 0x4204e3b2 0x4082ab70
+2026-12-13 21:48:12.071 FOB   4082abd0: 0x4082abd0 0x00101c0b 0x00101c0b 0x00000001 0x4082acfe 0x421b10dc 0x4082abf8 0xaff003e3
+2026-12-13 21:48:12.071 FOB   4082abf0: 0x00000000 0x421b10dc 0x000001ca 0x00000c97 0x00101c0b 0xa7583c6e 0x00000c80 0x00000ff8
+2026-12-13 21:48:12.071 FOB   4082ac10: 0x0000000b 0x4204de08 0x4082aca4 0x000003be 0x421c3418 0x421e7c64 0x421e7cb1 0x0000000c
+2026-12-13 21:48:12.071 FOB   4082ac30: 0x00000001 0x00000005 0x4082ad78 0x4082ac70 0x4082ad30 0x421b10dc 0x421b10dc 0x4204f802
+2026-12-13 21:48:12.071 FOB   4082ac50: 0x000001ca 0x000001cc 0x4204e3b2 0x4204e000 0x002ffc00 0x00000001 0x4082ad48 0x42172000
+2026-12-13 21:48:12.071 FOB   4082ac70: 0x000001ca 0x000001cc 0x0000022a 0x00000c80 0x500ffc1c 0x00010018 0x0000055d 0x0000055e
+2026-12-13 21:48:12.071 FOB   4082ac90: 0x500ffc1c 0x4082ad04 0x4082acfe 0x421e7cbc 0x421e7b68 0x421b10dc 0x421e7cb1 0x0000000b
+2026-12-13 21:48:12.071 FOB   4082acb0: 0x421c3418 0x421e7c64 0x421e7cb1 0x0000000c 0x00001800 0x0010180f 0x4082ad10 0x00000000
+2026-12-13 21:48:12.071 FOB   4082acd0: 0x00000006 0x421b10dc 0x421b10dc 0x4204fc7e 0x00000006 0x421b10dc 0x10101c06 0x42050354
+2026-12-13 21:48:12.071 FOB   4082acf0: 0x42049d6e 0x421e7710 0x00000004 0x00070004 0x421e52c1 0x421e7cb1 0x0000022a 0x00000c80
+2026-12-13 21:48:12.071 FOB   4082ad10: 0x000001ca 0x000001cc 0x0000022a 0x00000c80 0x500ffc1c 0x00010019 0x0000055d 0x0000055e
+2026-12-13 21:48:12.133 FOB   4082ad30: 0x000001ca 0x000001cc 0x0000022a 0x00000c80 0x500ffc1c 0x00010019 0x0000055d 0x0000055e
+2026-12-13 21:48:12.133 FOB   4082ad50: 0x00000000 0x421e7b34 0x421c34b0 0x00110502 0x00000000 0x421e7c90 0x421c34b0 0x00000001
+2026-12-13 21:48:12.133 FOB   4082ad70: 0x00000001 0x421e7cb0 0x4ff01c00 0x00000000 0x40101c00 0x00000000 0x00101c0b 0x421e7cb1
+2026-12-13 21:48:12.133 FOB   4082ad90: 0x10101c06 0x4082ad10 0x4ff01800 0x00000000 0x421e52c0 0x421e7b30 0x421c3417 0x0000000c
+2026-12-13 21:48:12.133 FOB   4082adb0: 0x00000000 0x421e7c90 0x421c34b0 0x421bbed0 0x421e52c0 0x421e7b30 0x421b1030 0x4204a1e0
+2026-12-13 21:48:12.133 FOB   4082add0: 0x00000020 0x0000000c 0x421e7cb0 0x42034100 0x421e7c94 0x4082ae18 0x00000002 0x42048892
+2026-12-13 21:48:12.133 FOB   
+2026-12-13 21:48:12.133 FOB   
+2026-12-13 21:48:12.133 FOB   
+2026-12-13 21:48:12.133 FOB   ELF file SHA256: b82a9bb22
+2026-12-13 21:48:12.133 FOB   
+2026-12-13 21:48:12.133 FOB   Rebooting...
+2026-12-13 21:48:12.133 FOB   ESP-ROM:esp32c5-eco2-20250121
+2026-12-13 21:48:12.133 FOB   Build:Jan 21 2025
+2026-12-13 21:48:12.134 FOB   rst:0xc (SW_CPU),boot:0x19 (SPI_FAST_FLASH_BOOT)
+2026-12-13 21:48:12.134 FOB   Core0 Saved PC:0x4080dac6
+2026-12-13 21:48:12.135 FOB   SPI mode:DIO, clock div:1
+2026-12-13 21:48:12.137 FOB   load:0x408556b0,len:0xdfc
+2026-12-13 21:48:12.139 FOB   load:0x4084bba0,len:0xc4c
+2026-12-13 21:48:12.142 FOB   load:0x4084e5a0,len:0x2ee8
+2026-12-13 21:48:12.145 FOB   entry 0x4084bba0
+2026-12-13 21:48:18.079 FOB   SafePing Fob FOB-001 firmware 2026.12.13b
+2026-12-13 21:48:18.079 FOB   MicroPython 1.27.0
+2026-12-13 21:48:18.080 FOB   Reset cause: 2 crash
+2026-12-13 21:48:18.080 FOB   Press record: RTC memory, kept through a crash
+2026-12-13 21:48:18.080 FOB   PRESS_FOUND stage=kind boots=1
+2026-12-13 21:48:18.081 FOB   LoRa fallback on: CS 26 RST 6
+2026-12-13 21:48:18.082 FOB   Button: soft interrupt
+2026-12-13 21:48:18.083 FOB   GPS on
+2026-12-13 21:48:18.093 FOB   Sensors: pressure on, battery gauge on
+2026-12-13 21:48:18.094 FOB   LoRa acks: signed, waiting up to 1000 ms, up to 3 tries
+2026-12-13 21:48:18.347 FOB   WiFi path: p35528d1.ala.us-east-1.emqxsl.com:8883 TLS on, budget 5000 ms (join 3000 ms, ack 2000 ms)
+2026-12-13 21:48:20.196 FOB   WiFi connected
+2026-12-13 21:48:20.411 FOB   clock set by NTP, year 2026
+2026-12-13 21:48:20.539 FOB   SELF_CHECK key=ok counter=ok lora=ok gps=ok battery=ok pressure=ok wifi=ok reset=crash fw=2026.12.13b
+2026-12-13 21:48:21.920 FOB   COUNTER_JUMP from=1096 to=1104 rtc=1096 queue=0
+2026-12-13 21:48:21.921 FOB   PRESS_RESUMED kind=SUSPICIOUS stage=kind taps=- down=0 hold=0 boots=1 cut=1
+2026-12-13 21:48:22.341 FOB   no GPS fix, sending without a location
+2026-12-13 21:48:22.344 FOB   SAFEPING_MSG {"type": "SUSPICIOUS", "p": 98694, "cut": 1, "bat": 100, "sig": "9d2bb03fb92ae89a3af59a6e0218210243689278e0df06c92616fbb9dc7aeeab", "t": 2038, "ctr": 1105, "id": "FOB-001", "ts": 1797220101, "v": 1}
+2026-12-13 21:48:23.789 FOB   sent SUSPICIOUS ctr 1105 over WiFi, confirmed by the server
+2026-12-13 21:48:23.790 FOB   SEND_RESULT ctr=1105 kind=SUSPICIOUS path=wifi result=confirmed ms=1866 reason=-
+2026-12-13 21:48:23.794 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:48:27.204 FOB   SAFEPING_MSG {"wifi": 1, "ctr": 1106, "ts": 1797220106, "v": 1, "id": "FOB-001", "type": "BOOT", "sig": "19769929efc8cadc6717f90df7f16e0c7c8cf3cfe5d507869c945cd24b1d43e4", "fw": "2026.12.13b", "rst": 2, "bat": 100, "fail": 0}
+2026-12-13 21:48:28.818 FOB   sent BOOT ctr 1106 over WiFi, confirmed by the server
+2026-12-13 21:48:28.820 FOB   SEND_RESULT ctr=1106 kind=BOOT path=wifi result=confirmed ms=1615 reason=-
+2026-12-13 21:48:28.820 FOB   BOOT report confirmed
+2026-12-13 21:48:44.385 FOB   >>> [VIBRATE: one]
+2026-12-13 21:48:46.859 FOB   no GPS fix, sending without a location
+2026-12-13 21:48:46.861 FOB   SAFEPING_MSG {"type": "SUSPICIOUS", "p": 98697, "bat": 100, "sig": "d365fab5332665e352539b48db19d04a8483b9febf1a7589a89f30e0949a9cdf", "t": 2033, "ctr": 1107, "ts": 1797220126, "v": 1, "id": "FOB-001"}
+2026-12-13 21:48:48.055 FOB   sent SUSPICIOUS ctr 1107 over WiFi, confirmed by the server
+2026-12-13 21:48:48.056 FOB   SEND_RESULT ctr=1107 kind=SUSPICIOUS path=wifi result=confirmed ms=1669 reason=-
+2026-12-13 21:48:48.060 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:48:58.146 FOB   >>> [VIBRATE: one]
+2026-12-13 21:49:01.567 FOB   no GPS fix, sending without a location
+2026-12-13 21:49:01.569 FOB   SAFEPING_MSG {"type": "SUSPICIOUS", "p": 98694, "bat": 100, "sig": "ef808a2a96100b20ab8748bd4e6f7b7877b7ddcb4f7b71170bbef63171788fb6", "t": 2030, "ctr": 1108, "ts": 1797220141, "v": 1, "id": "FOB-001"}
+2026-12-13 21:49:02.800 FOB   sent SUSPICIOUS ctr 1108 over WiFi, confirmed by the server
+2026-12-13 21:49:02.801 FOB   SEND_RESULT ctr=1108 kind=SUSPICIOUS path=wifi result=confirmed ms=2655 reason=-
+2026-12-13 21:49:02.806 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:49:13.087 FOB   >>> [VIBRATE: one]
+2026-12-13 21:49:15.245 FOB   no GPS fix, sending without a location
+2026-12-13 21:49:15.247 FOB   SAFEPING_MSG {"type": "SUSPICIOUS", "p": 98697, "bat": 100, "sig": "07e28d60c26d7129e37655145d34dbe3082bd6de7694598343dfaa4e5cb16a2d", "t": 2026, "ctr": 1109, "ts": 1797220154, "v": 1, "id": "FOB-001"}
+2026-12-13 21:49:16.392 FOB   sent SUSPICIOUS ctr 1109 over WiFi, confirmed by the server
+2026-12-13 21:49:16.393 FOB   SEND_RESULT ctr=1109 kind=SUSPICIOUS path=wifi result=confirmed ms=1301 reason=-
+2026-12-13 21:49:16.397 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:49:27.124 FOB   no GPS fix, sending without a location
+2026-12-13 21:49:27.126 FOB   SAFEPING_MSG {"type": "MEDICAL", "p": 98700, "bat": 100, "sig": "1cfc7338aefe14c4f734cf7a30870f2556c9ea638a049fd0553dff90763c9eba", "t": 2026, "ctr": 1110, "ts": 1797220166, "v": 1, "id": "FOB-001"}
+2026-12-13 21:49:28.456 FOB   sent MEDICAL ctr 1110 over WiFi, confirmed by the server
+2026-12-13 21:49:28.457 FOB   SEND_RESULT ctr=1110 kind=MEDICAL path=wifi result=confirmed ms=1507 reason=-
+2026-12-13 21:49:28.461 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:49:40.223 FOB   no GPS fix, sending without a location
+2026-12-13 21:49:40.225 FOB   SAFEPING_MSG {"type": "MEDICAL", "p": 98698, "bat": 100, "sig": "81b521389d46222472284cfa554f5d3ddb64b8a503499f1e767253e7da663d56", "t": 2023, "ctr": 1111, "ts": 1797220179, "v": 1, "id": "FOB-001"}
+2026-12-13 21:49:41.404 FOB   sent MEDICAL ctr 1111 over WiFi, confirmed by the server
+2026-12-13 21:49:41.405 FOB   SEND_RESULT ctr=1111 kind=MEDICAL path=wifi result=confirmed ms=1408 reason=-
+2026-12-13 21:49:41.409 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:49:52.573 FOB   no GPS fix, sending without a location
+2026-12-13 21:49:52.575 FOB   SAFEPING_MSG {"type": "MEDICAL", "p": 98705, "bat": 100, "sig": "5f8b0b5331e90c45767d673fa90257fd5ef3e165c1bea59706a1e64b004a3a52", "t": 2023, "ctr": 1112, "ts": 1797220192, "v": 1, "id": "FOB-001"}
+2026-12-13 21:49:53.792 FOB   sent MEDICAL ctr 1112 over WiFi, confirmed by the server
+2026-12-13 21:49:53.793 FOB   SEND_RESULT ctr=1112 kind=MEDICAL path=wifi result=confirmed ms=1446 reason=-
+2026-12-13 21:49:53.797 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:50:03.501 FOB   no GPS fix, sending without a location
+2026-12-13 21:50:03.503 FOB   SAFEPING_MSG {"type": "MEDICAL", "p": 98703, "bat": 100, "sig": "a5034746dff22aa4c1942d5faa2159501b2fd8ac969b4147f585a775072aed95", "t": 2023, "ctr": 1113, "ts": 1797220203, "v": 1, "id": "FOB-001"}
+2026-12-13 21:50:04.763 FOB   sent MEDICAL ctr 1113 over WiFi, confirmed by the server
+2026-12-13 21:50:04.764 FOB   SEND_RESULT ctr=1113 kind=MEDICAL path=wifi result=confirmed ms=1511 reason=-
+2026-12-13 21:50:04.768 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:50:12.317 FOB   >>> [VIBRATE: one]
+2026-12-13 21:50:14.600 FOB   no GPS fix, sending without a location
+2026-12-13 21:50:14.603 FOB   SAFEPING_MSG {"type": "SUSPICIOUS", "p": 98705, "bat": 100, "sig": "b922d54fbc509e1cfe8bcecf6e1268b523ec0af43939afa646283e33f872abd5", "t": 2023, "ctr": 1114, "ts": 1797220214, "v": 1, "id": "FOB-001"}
+2026-12-13 21:50:16.113 FOB   sent SUSPICIOUS ctr 1114 over WiFi, confirmed by the server
+2026-12-13 21:50:16.115 FOB   SEND_RESULT ctr=1114 kind=SUSPICIOUS path=wifi result=confirmed ms=1789 reason=-
+2026-12-13 21:50:16.119 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:50:43.608 FOB   no GPS fix, sending without a location
+2026-12-13 21:50:43.610 FOB   SAFEPING_MSG {"type": "MEDICAL", "p": 98705, "bat": 100, "sig": "7fb72593d9663b0ae9494b03e3d3cabacbf72bfe3b5fb8cbe3c4519b45d077c3", "t": 2018, "ctr": 1115, "ts": 1797220243, "v": 1, "id": "FOB-001"}
+2026-12-13 21:50:46.423 FOB   sent MEDICAL ctr 1115 over WiFi, confirmed by the server
+2026-12-13 21:50:46.425 FOB   SEND_RESULT ctr=1115 kind=MEDICAL path=wifi result=confirmed ms=3123 reason=-
+2026-12-13 21:50:46.428 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:50:57.037 FOB   no GPS fix, sending without a location
+2026-12-13 21:50:57.039 FOB   SAFEPING_MSG {"type": "MEDICAL", "p": 98710, "bat": 100, "sig": "e9cb3744ca2e343e61823dd11b1eacc02b773f4f446cc9b53cf1d6497bc8c740", "t": 2018, "ctr": 1116, "ts": 1797220256, "v": 1, "id": "FOB-001"}
+2026-12-13 21:50:59.550 FOB   sent MEDICAL ctr 1116 over WiFi, confirmed by the server
+2026-12-13 21:50:59.551 FOB   SEND_RESULT ctr=1116 kind=MEDICAL path=wifi result=confirmed ms=2846 reason=-
+2026-12-13 21:50:59.555 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:51:08.526 FOB   no GPS fix, sending without a location
+2026-12-13 21:51:08.528 FOB   SAFEPING_MSG {"type": "MEDICAL", "p": 98707, "bat": 100, "sig": "0b83580a88866d80013fe228bdd20cbd94b3880aaf730895f2cbff8a9aaef2cd", "t": 2017, "ctr": 1117, "ts": 1797220268, "v": 1, "id": "FOB-001"}
+2026-12-13 21:51:11.014 FOB   sent MEDICAL ctr 1117 over WiFi, confirmed by the server
+2026-12-13 21:51:11.015 FOB   SEND_RESULT ctr=1117 kind=MEDICAL path=wifi result=confirmed ms=2850 reason=-
+2026-12-13 21:51:11.019 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:51:20.992 FOB   >>> [VIBRATE: short]
+2026-12-13 21:51:21.875 FOB   no GPS fix, sending without a location
+2026-12-13 21:51:21.877 FOB   SAFEPING_MSG {"type": "SILENT", "p": 98711, "bat": 100, "sig": "bfd633d01093512414871ff287bac382d2d1c1b505daabb116d74db631ea6c1e", "t": 2016, "ctr": 1118, "ts": 1797220281, "v": 1, "id": "FOB-001"}
+2026-12-13 21:51:23.140 FOB   sent SILENT ctr 1118 over WiFi, confirmed by the server
+2026-12-13 21:51:23.141 FOB   SEND_RESULT ctr=1118 kind=SILENT path=wifi result=confirmed ms=1645 reason=-
+2026-12-13 21:51:23.143 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:51:33.235 FOB   >>> [VIBRATE: short]
+2026-12-13 21:51:34.144 FOB   no GPS fix, sending without a location
+2026-12-13 21:51:34.146 FOB   SAFEPING_MSG {"type": "SILENT", "p": 98714, "bat": 100, "sig": "1b2b3c1383431e447191f021c8ff6b9c7cf85f5e0e103627b7bba7a38b5b8023", "t": 2016, "ctr": 1119, "ts": 1797220293, "v": 1, "id": "FOB-001"}
+2026-12-13 21:51:35.417 FOB   sent SILENT ctr 1119 over WiFi, confirmed by the server
+2026-12-13 21:51:35.418 FOB   SEND_RESULT ctr=1119 kind=SILENT path=wifi result=confirmed ms=1681 reason=-
+2026-12-13 21:51:35.420 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:51:44.442 FOB   >>> [VIBRATE: short]
+2026-12-13 21:51:45.383 FOB   no GPS fix, sending without a location
+2026-12-13 21:51:45.385 FOB   SAFEPING_MSG {"type": "SILENT", "p": 98712, "bat": 100, "sig": "559c5dea5e1b5e7ecfdf194aa8b75b1996746d7729450defcf22482939ee72e3", "t": 2016, "ctr": 1120, "ts": 1797220304, "v": 1, "id": "FOB-001"}
+2026-12-13 21:51:47.901 FOB   sent SILENT ctr 1120 over WiFi, confirmed by the server
+2026-12-13 21:51:47.902 FOB   SEND_RESULT ctr=1120 kind=SILENT path=wifi result=confirmed ms=2957 reason=-
+2026-12-13 21:51:47.904 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:51:56.719 FOB   >>> [VIBRATE: short]
+2026-12-13 21:51:57.682 FOB   no GPS fix, sending without a location
+2026-12-13 21:51:57.684 FOB   SAFEPING_MSG {"type": "SILENT", "p": 98713, "bat": 100, "sig": "1ce942518c9e05710618cc1453572ae8f6a1ef2d2e483fa296bddc944d0c13b5", "t": 2017, "ctr": 1121, "ts": 1797220317, "v": 1, "id": "FOB-001"}
+2026-12-13 21:51:58.827 FOB   sent SILENT ctr 1121 over WiFi, confirmed by the server
+2026-12-13 21:51:58.828 FOB   SEND_RESULT ctr=1121 kind=SILENT path=wifi result=confirmed ms=1605 reason=-
+2026-12-13 21:51:58.830 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:52:09.391 FOB   >>> [VIBRATE: short]
+2026-12-13 21:52:10.832 FOB   
+2026-12-13 21:52:10.832 FOB   A fatal error occurred. The crash dump printed below may be used to help
+2026-12-13 21:52:10.832 FOB   determine what caused it. If you are not already running the most recent
+2026-12-13 21:52:10.832 FOB   version of MicroPython, consider upgrading. New versions often fix bugs.
+2026-12-13 21:52:10.832 FOB   
+2026-12-13 21:52:10.832 FOB   To learn more about how to debug and/or report this crash visit the wiki
+2026-12-13 21:52:10.832 FOB   page at: https://github.com/micropython/micropython/wiki/ESP32-debugging
+2026-12-13 21:52:10.832 FOB   
+2026-12-13 21:52:10.832 FOB   MPY version : v1.27.0 on 2026-02-04
+2026-12-13 21:52:10.832 FOB   IDF version : v5.5.1-dirty
+2026-12-13 21:52:10.832 FOB   Machine     : SparkFun Thing Plus ESP32-C5 with ESP32C5
+2026-12-13 21:52:10.832 FOB   
+2026-12-13 21:52:10.832 FOB   Guru Meditation Error: Core  0 panic'ed (Cache error).
+2026-12-13 21:52:10.832 FOB   Cache access error
+2026-12-13 21:52:10.832 FOB   
+2026-12-13 21:52:10.832 FOB   Core  0 register dump:
+2026-12-13 21:52:10.832 FOB   MEPC    : 0x40000344  RA      : 0x4002a382  SP      : 0x4082ab10  GP      : 0x40810b84
+2026-12-13 21:52:10.832 FOB   TP      : 0x4082bb40  T0      : 0x4002ccb0  T1      : 0x400000e2  T2      : 0x0be0ff1f
+2026-12-13 21:52:10.832 FOB   S0/FP   : 0x40812a84  S1      : 0x00000020  A0      : 0x40812aa4  A1      : 0x4081afe0
+2026-12-13 21:52:10.832 FOB   A2      : 0x00000001  A3      : 0x08088000  A4      : 0x600c8000  A5      : 0x40000344
+2026-12-13 21:52:10.832 FOB   A6      : 0x40812a84  A7      : 0x00000000  S2      : 0x40835580  S3      : 0x421b1170
+2026-12-13 21:52:10.832 FOB   S4      : 0x4085ffe4  S5      : 0x00000004  S6      : 0x00000020  S7      : 0x003cc3e0
+2026-12-13 21:52:10.832 FOB   S8      : 0x421b10dc  S9      : 0x00000000  S10     : 0x00000004  S11     : 0x00000000
+2026-12-13 21:52:10.832 FOB   T3      : 0x00000014  T4      : 0x4081b000  T5      : 0x4081b000  T6      : 0x0b000040
+2026-12-13 21:52:10.832 FOB   MSTATUS : 0x00001881  MTVEC   : 0x40800003  MCAUSE  : 0x00000019  MTVAL   : 0x00000000
+2026-12-13 21:52:10.832 FOB   MHARTID : 0x00000000
+2026-12-13 21:52:10.832 FOB   
+2026-12-13 21:52:10.832 FOB   Stack memory:
+2026-12-13 21:52:10.832 FOB   4082ab10: 0x40835580 0x00000020 0x00000101 0x4002aad0 0x421b10dc 0x00000004 0x00000003 0x40812a84
+2026-12-13 21:52:10.832 FOB   4082ab30: 0x421b10dc 0x00000000 0x00000004 0x00000020 0x00000004 0x00000000 0x421b10dc 0x000004c0
+2026-12-13 21:52:10.832 FOB   4082ab50: 0x00000003 0x00000004 0x421b10dc 0x421b1020 0x00000004 0x001cc3e0 0x421b1040 0x4206997c
+2026-12-13 21:52:10.832 FOB   4082ab70: 0x421b10dc 0x421b1170 0x00000020 0x00000001 0x4204d3fa 0x421b1040 0x00000000 0x000001cc
+2026-12-13 21:52:10.832 FOB   4082ab90: 0x4082ac1c 0x00000004 0x000003eb 0x4204906a 0x42188d64 0x00000001 0x00000020 0x421b1170
+2026-12-13 21:52:10.832 FOB   4082abb0: 0x00000000 0x00000000 0xdffffc08 0x4204d018 0x4082ac20 0x00000004 0x00000000 0x00000000
+2026-12-13 21:52:10.832 FOB   4082abd0: 0x00000018 0x000003eb 0x00000000 0x4082ad90 0x00000005 0x4204ced8 0x00000000 0x4082ae98
+2026-12-13 21:52:10.832 FOB   4082abf0: 0x00000000 0x400ffc00 0xb0101c08 0x4204d3c6 0x421b10dc 0x000003df 0x4082ae30 0x10101c06
+2026-12-13 21:52:10.832 FOB   4082ac10: 0x00000080 0x00000080 0x4085ffe4 0x00000000 0x000001cc 0x000003e3 0x4082ad90 0x000003df
+2026-12-13 21:52:10.832 FOB   4082ac30: 0xb0101c08 0x4082ae98 0x00000005 0x400ffc00 0x00000000 0x00180000 0x421b0000 0x4204ced8
+2026-12-13 21:52:10.832 FOB   4082ac50: 0x4082ad18 0x00000000 0x4082ac20 0x000001cc 0x000003e3 0x00000000 0x421b10dc 0x00001000
+2026-12-13 21:52:10.832 FOB   4082ac70: 0x00000fff 0x00001000 0x421b10dc 0x421b1020 0x00000004 0x001ccf80 0x421b1040 0x4206997c
+2026-12-13 21:52:10.832 FOB   4082ac90: 0x00000004 0x421b1170 0x00000080 0x00000001 0x4082acf0 0x421b1040 0x00000000 0x000000fe
+2026-12-13 21:52:10.832 FOB   4082acb0: 0x4204d000 0x4082ad18 0x00000001 0x00000018 0x4082ae50 0x00000005 0x4082ae98 0x00000000
+2026-12-13 21:52:10.832 FOB   4082acd0: 0x421b10dc 0x4082ad90 0x421b10dc 0x4204f608 0x00000018 0x00000000 0x4204ced8 0x4082ad18
+2026-12-13 21:52:10.832 FOB   4082acf0: 0x4082acf0 0x00101c0b 0x00101c0b 0x00000018 0x4082ae1e 0x00001000 0x00000019 0x500ffc28
+2026-12-13 21:52:10.832 FOB   4082ad10: 0x00000000 0x421b10dc 0x0000034b 0x4204d8c0 0x421d94a8 0x00000002 0x00000001 0x78000000
+2026-12-13 21:52:10.832 FOB   4082ad30: 0x0000000b 0x4204de08 0x4082adc4 0x000003be 0x421c3418 0x421d95a4 0x421d95f1 0x0000000c
+2026-12-13 21:52:10.832 FOB   4082ad50: 0x00000001 0x00000005 0x4082ae98 0x4082ad90 0x4082ae50 0x421b10dc 0x421b10dc 0x4204f802
+2026-12-13 21:52:10.832 FOB   4082ad70: 0x000001cc 0x000001ca 0x4204e3b2 0x4204e000 0x002ffc00 0x00000001 0x4082ae68 0x42172000
+2026-12-13 21:52:10.832 FOB   4082ad90: 0x000001cc 0x000001ca 0x0000022b 0x00001000 0x500ffc28 0x00000018 0x0000055d 0x0000055e
+2026-12-13 21:52:10.832 FOB   4082adb0: 0x500ffc28 0x4082ae24 0x4082ae1e 0x421d95fc 0x421d94a8 0x421b10dc 0x421d95f1 0x0000000b
+2026-12-13 21:52:10.832 FOB   4082add0: 0x421c3418 0x421d95a4 0x421d95f1 0x0000000c 0x00001800 0x0010180f 0x4082ae30 0x00000000
+2026-12-13 21:52:10.832 FOB   4082adf0: 0x00000006 0x421b10dc 0x421b10dc 0x4204fc7e 0x00000006 0x421b10dc 0x10101c06 0x42050354
+2026-12-13 21:52:10.832 FOB   4082ae10: 0x42049d6e 0x421d9050 0x00000004 0x00070004 0x421dc871 0x421d95f1 0x0000022b 0x00001000
+2026-12-13 21:52:10.832 FOB   4082ae30: 0x000001cc 0x000001ca 0x0000022b 0x00001000 0x500ffc28 0x00000019 0x0000055d 0x0000055e
+2026-12-13 21:52:10.894 FOB   4082ae50: 0x000001cc 0x000001ca 0x0000022b 0x00001000 0x500ffc28 0x00000019 0x0000055d 0x0000055e
+2026-12-13 21:52:10.894 FOB   4082ae70: 0x00000000 0x421d9474 0x421c34b0 0x00110502 0x00000000 0x421d95d0 0x421c34b0 0x00000001
+2026-12-13 21:52:10.894 FOB   4082ae90: 0x00000001 0x421d95f0 0x4ff01c00 0x00000000 0x40101c00 0x00000000 0x00101c0b 0x421d95f1
+2026-12-13 21:52:10.894 FOB   4082aeb0: 0x10101c06 0x4082ae30 0x4ff01800 0x00000000 0x421dc870 0x421d9470 0x421c3417 0x0000000c
+2026-12-13 21:52:10.894 FOB   4082aed0: 0x00000000 0x421d95d0 0x421c34b0 0x421bbed0 0x421dc870 0x421d9470 0x421b1030 0x4204a1e0
+2026-12-13 21:52:10.894 FOB   4082aef0: 0x00000020 0x0000000c 0x421d95f0 0x42034100 0x421d95d4 0x4082af38 0x00000002 0x42048892
+2026-12-13 21:52:10.894 FOB   
+2026-12-13 21:52:10.894 FOB   
+2026-12-13 21:52:10.894 FOB   
+2026-12-13 21:52:10.894 FOB   ELF file SHA256: b82a9bb22
+2026-12-13 21:52:10.894 FOB   
+2026-12-13 21:52:10.894 FOB   Rebooting...
+2026-12-13 21:52:10.894 FOB   ESP-ROM:esp32c5-eco2-20250121
+2026-12-13 21:52:10.894 FOB   Build:Jan 21 2025
+2026-12-13 21:52:10.895 FOB   rst:0xc (SW_CPU),boot:0x19 (SPI_FAST_FLASH_BOOT)
+2026-12-13 21:52:10.895 FOB   Core0 Saved PC:0x4080dac6
+2026-12-13 21:52:10.896 FOB   SPI mode:DIO, clock div:1
+2026-12-13 21:52:10.898 FOB   load:0x408556b0,len:0xdfc
+2026-12-13 21:52:10.900 FOB   load:0x4084bba0,len:0xc4c
+2026-12-13 21:52:10.903 FOB   load:0x4084e5a0,len:0x2ee8
+2026-12-13 21:52:10.906 FOB   entry 0x4084bba0
+2026-12-13 21:52:17.249 FOB   SafePing Fob FOB-001 firmware 2026.12.13b
+2026-12-13 21:52:17.249 FOB   MicroPython 1.27.0
+2026-12-13 21:52:17.250 FOB   Reset cause: 2 crash
+2026-12-13 21:52:17.250 FOB   Press record: RTC memory, kept through a crash
+2026-12-13 21:52:17.250 FOB   PRESS_FOUND stage=kind boots=1
+2026-12-13 21:52:17.251 FOB   LoRa fallback on: CS 26 RST 6
+2026-12-13 21:52:17.252 FOB   Button: soft interrupt
+2026-12-13 21:52:17.252 FOB   GPS on
+2026-12-13 21:52:17.262 FOB   Sensors: pressure on, battery gauge on
+2026-12-13 21:52:17.262 FOB   LoRa acks: signed, waiting up to 1000 ms, up to 3 tries
+2026-12-13 21:52:17.516 FOB   WiFi path: p35528d1.ala.us-east-1.emqxsl.com:8883 TLS on, budget 5000 ms (join 3000 ms, ack 2000 ms)
+2026-12-13 21:52:20.501 FOB   WiFi connected
+2026-12-13 21:52:21.572 FOB   clock set by NTP, year 2026
+2026-12-13 21:52:21.691 FOB   SELF_CHECK key=ok counter=ok lora=ok gps=ok battery=ok pressure=ok wifi=ok reset=crash fw=2026.12.13b
+2026-12-13 21:52:24.111 FOB   COUNTER_JUMP from=1122 to=1130 rtc=1122 queue=0
+2026-12-13 21:52:24.112 FOB   PRESS_RESUMED kind=SILENT stage=kind taps=- down=0 hold=0 boots=1 cut=1
+2026-12-13 21:52:24.260 FOB   no GPS fix, sending without a location
+2026-12-13 21:52:24.262 FOB   SAFEPING_MSG {"type": "SILENT", "p": 98717, "cut": 1, "bat": 100, "sig": "50ba3a60a6b69a3983fc330e3116509008c67d6e16eccb504b8740c2f457cd03", "t": 2006, "ctr": 1131, "id": "FOB-001", "ts": 1797220343, "v": 1}
+2026-12-13 21:52:26.713 FOB   sent SILENT ctr 1131 over WiFi, confirmed by the server
+2026-12-13 21:52:26.714 FOB   SEND_RESULT ctr=1131 kind=SILENT path=wifi result=confirmed ms=2601 reason=-
+2026-12-13 21:52:26.716 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:52:29.855 FOB   SAFEPING_MSG {"wifi": 1, "ctr": 1132, "ts": 1797220349, "v": 1, "id": "FOB-001", "type": "BOOT", "sig": "5e85b4656bfdc7bf95c31b5107fbdafe969c098b7fb1a88295962388d379b4da", "fw": "2026.12.13b", "rst": 2, "bat": 100, "fail": 0}
+2026-12-13 21:52:31.176 FOB   sent BOOT ctr 1132 over WiFi, confirmed by the server
+2026-12-13 21:52:31.177 FOB   SEND_RESULT ctr=1132 kind=BOOT path=wifi result=confirmed ms=1321 reason=-
+2026-12-13 21:52:31.177 FOB   BOOT report confirmed
+2026-12-13 21:52:37.154 FOB   >>> [VIBRATE: short]
+2026-12-13 21:52:37.860 FOB   no GPS fix, sending without a location
+2026-12-13 21:52:37.862 FOB   SAFEPING_MSG {"type": "SILENT", "p": 98720, "bat": 100, "sig": "8579c9e15bc707caecfa1ac500185d61d918c4c7de92a2156cdc68215d514532", "t": 2004, "ctr": 1133, "ts": 1797220357, "v": 1, "id": "FOB-001"}
+2026-12-13 21:52:41.417 FOB   sent SILENT ctr 1133 over WiFi, confirmed by the server
+2026-12-13 21:52:41.418 FOB   SEND_RESULT ctr=1133 kind=SILENT path=wifi result=confirmed ms=3761 reason=-
+2026-12-13 21:52:41.421 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:52:51.254 FOB   >>> [VIBRATE: short]
+2026-12-13 21:52:51.990 FOB   no GPS fix, sending without a location
+2026-12-13 21:52:51.992 FOB   SAFEPING_MSG {"type": "SILENT", "p": 98718, "bat": 100, "sig": "64114dea84371a7146d4b3a5ffeb77367529e8ef79b7b37bcad70ba7e73287d8", "t": 2001, "ctr": 1134, "ts": 1797220371, "v": 1, "id": "FOB-001"}
+2026-12-13 21:52:53.489 FOB   sent SILENT ctr 1134 over WiFi, confirmed by the server
+2026-12-13 21:52:53.491 FOB   SEND_RESULT ctr=1134 kind=SILENT path=wifi result=confirmed ms=1734 reason=-
+2026-12-13 21:52:53.493 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:53:06.014 FOB   >>> [VIBRATE: short]
+2026-12-13 21:53:06.778 FOB   no GPS fix, sending without a location
+2026-12-13 21:53:06.780 FOB   SAFEPING_MSG {"type": "SILENT", "p": 98715, "bat": 100, "sig": "cc6597223ee4677c42bc9b16d4ab3c6c38d220d7f38c5c62c52676a22bf98a54", "t": 2001, "ctr": 1135, "ts": 1797220386, "v": 1, "id": "FOB-001"}
+2026-12-13 21:53:07.837 FOB   sent SILENT ctr 1135 over WiFi, confirmed by the server
+2026-12-13 21:53:07.838 FOB   SEND_RESULT ctr=1135 kind=SILENT path=wifi result=confirmed ms=1319 reason=-
+2026-12-13 21:53:07.839 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:53:18.181 FOB   >>> [VIBRATE: short]
+2026-12-13 21:53:18.988 FOB   no GPS fix, sending without a location
+2026-12-13 21:53:18.989 FOB   SAFEPING_MSG {"type": "SILENT", "p": 98717, "bat": 100, "sig": "3718b3b7d5d2fa049c42570fce9a2aa64ba5232a1a4419af5271b6b424ffe8bd", "t": 2002, "ctr": 1136, "ts": 1797220398, "v": 1, "id": "FOB-001"}
+2026-12-13 21:53:20.295 FOB   sent SILENT ctr 1136 over WiFi, confirmed by the server
+2026-12-13 21:53:20.296 FOB   SEND_RESULT ctr=1136 kind=SILENT path=wifi result=confirmed ms=1612 reason=-
+2026-12-13 21:53:20.298 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:53:30.995 FOB   >>> [VIBRATE: short]
+2026-12-13 21:53:32.058 FOB   
+2026-12-13 21:53:32.058 FOB   A fatal error occurred. The crash dump printed below may be used to help
+2026-12-13 21:53:32.058 FOB   determine what caused it. If you are not already running the most recent
+2026-12-13 21:53:32.058 FOB   version of MicroPython, consider upgrading. New versions often fix bugs.
+2026-12-13 21:53:32.058 FOB   
+2026-12-13 21:53:32.058 FOB   To learn more about how to debug and/or report this crash visit the wiki
+2026-12-13 21:53:32.058 FOB   page at: https://github.com/micropython/micropython/wiki/ESP32-debugging
+2026-12-13 21:53:32.058 FOB   
+2026-12-13 21:53:32.058 FOB   MPY version : v1.27.0 on 2026-02-04
+2026-12-13 21:53:32.058 FOB   IDF version : v5.5.1-dirty
+2026-12-13 21:53:32.058 FOB   Machine     : SparkFun Thing Plus ESP32-C5 with ESP32C5
+2026-12-13 21:53:32.058 FOB   
+2026-12-13 21:53:32.058 FOB   Guru Meditation Error: Core  0 panic'ed (Cache error).
+2026-12-13 21:53:32.058 FOB   Cache access error
+2026-12-13 21:53:32.058 FOB   
+2026-12-13 21:53:32.058 FOB   Core  0 register dump:
+2026-12-13 21:53:32.058 FOB   MEPC    : 0x4002a37e  RA      : 0x4002a390  SP      : 0x4082ab10  GP      : 0x40810b84
+2026-12-13 21:53:32.058 FOB   TP      : 0x4082bb40  T0      : 0x4002ccb0  T1      : 0x400000e2  T2      : 0xa0890d78
+2026-12-13 21:53:32.058 FOB   S0/FP   : 0x40812a84  S1      : 0x00000020  A0      : 0x40812aa4  A1      : 0x4081afe0
+2026-12-13 21:53:32.058 FOB   A2      : 0x00000001  A3      : 0x08088000  A4      : 0x600c8000  A5      : 0x40812b48
+2026-12-13 21:53:32.058 FOB   A6      : 0x40812a84  A7      : 0x00000000  S2      : 0x40836edc  S3      : 0x421b1170
+2026-12-13 21:53:32.058 FOB   S4      : 0x4085ffe4  S5      : 0x00000004  S6      : 0x00000020  S7      : 0x003ca7a0
+2026-12-13 21:53:32.058 FOB   S8      : 0x421b10dc  S9      : 0x00000000  S10     : 0x00000004  S11     : 0x00000000
+2026-12-13 21:53:32.058 FOB   T3      : 0x00000014  T4      : 0x4081b000  T5      : 0x4081b000  T6      : 0x73003830
+2026-12-13 21:53:32.058 FOB   MSTATUS : 0x00001881  MTVEC   : 0x40800003  MCAUSE  : 0x00000019  MTVAL   : 0x00000000
+2026-12-13 21:53:32.058 FOB   MHARTID : 0x00000000
+2026-12-13 21:53:32.058 FOB   
+2026-12-13 21:53:32.058 FOB   Stack memory:
+2026-12-13 21:53:32.058 FOB   4082ab10: 0x40836edc 0x00000020 0x00000101 0x4002aad0 0x42199278 0x00000004 0x42199278 0x40812a84
+2026-12-13 21:53:32.058 FOB   4082ab30: 0x00000000 0x421b1040 0x00000001 0x00000020 0x00000004 0x00000000 0x421b10dc 0x00000780
+2026-12-13 21:53:32.058 FOB   4082ab50: 0x00000003 0x00000004 0x421b10dc 0x421b1020 0x00000004 0x001ca7a0 0x421b1040 0x4206997c
+2026-12-13 21:53:32.058 FOB   4082ab70: 0x421b10dc 0x421b1170 0x00000020 0x00000001 0x4204ce84 0x421b1040 0x00000000 0x000001ca
+2026-12-13 21:53:32.058 FOB   4082ab90: 0x4082ac1c 0x00000004 0x000007a0 0x4204906a 0x42188d64 0x00000001 0x00000020 0x421b1170
+2026-12-13 21:53:32.058 FOB   4082abb0: 0x4082ac20 0xffffffff 0xb0104408 0x4204d018 0x4082ac20 0x00000004 0x00000000 0x00000000
+2026-12-13 21:53:32.058 FOB   4082abd0: 0x00000000 0x000007a0 0x00000000 0x4082ae30 0x00000000 0x4204ce52 0x00000002 0x00000000
+2026-12-13 21:53:32.058 FOB   4082abf0: 0x00000000 0x00000000 0xd00ffc21 0x4204d3c6 0x421b10dc 0x0000077b 0x4082ae30 0x10101c06
+2026-12-13 21:53:32.058 FOB   4082ac10: 0x00000080 0x00000080 0x4085ffe4 0xd00ffc21 0x000001ca 0x0000077f 0x4082ad90 0x000009e0
+2026-12-13 21:53:32.058 FOB   4082ac30: 0x500ffc1c 0x4082aeb8 0x00000001 0x00000000 0x00000000 0x00000000 0x00000000 0x4204e3b2
+2026-12-13 21:53:32.058 FOB   4082ac50: 0x4082ad04 0x00000000 0x00000000 0x00000000 0x00000000 0x4082ae30 0x00000308 0xb0104408
+2026-12-13 21:53:32.058 FOB   4082ac70: 0x00000000 0x00000000 0x600ffc00 0x20000000 0x00070006 0x001c0001 0x4204e3b2 0x4082ad04
+2026-12-13 21:53:32.058 FOB   4082ac90: 0xb0104008 0x4082ac20 0x000001ca 0x0000030c 0x4082acf0 0x421b1040 0x00000000 0x000003be
+2026-12-13 21:53:32.058 FOB   4082acb0: 0x421c3418 0x421ea9f4 0x421eaa41 0x0000000c 0x4082ae50 0x00000005 0x4082ae98 0x4082ad18
+2026-12-13 21:53:32.058 FOB   4082acd0: 0x421b10dc 0x4082ad90 0x421b10dc 0x4204f4f8 0x00000000 0x00000000 0x4204e3b2 0x4082ac90
+2026-12-13 21:53:32.058 FOB   4082acf0: 0x4082acf0 0x00101c0b 0x00101c0b 0x00000001 0x4082ae1e 0x421b10dc 0x4082ad18 0xaff003e3
+2026-12-13 21:53:32.058 FOB   4082ad10: 0x00000000 0x421b10dc 0x000001ca 0x000009f7 0x00101c0b 0xa7583c6e 0x000009e0 0x00000ff8
+2026-12-13 21:53:32.058 FOB   4082ad30: 0x0000000b 0x4204de08 0x4082adc4 0x000003be 0x421c3418 0x421ea9f4 0x421eaa41 0x0000000c
+2026-12-13 21:53:32.058 FOB   4082ad50: 0x00000001 0x00000005 0x4082ae98 0x4082ad90 0x4082ae50 0x421b10dc 0x421b10dc 0x4204f802
+2026-12-13 21:53:32.058 FOB   4082ad70: 0x000001ca 0x000001cc 0x4204e3b2 0x4204e000 0x002ffc00 0x00000001 0x4082ae68 0x42172000
+2026-12-13 21:53:32.058 FOB   4082ad90: 0x000001ca 0x000001cc 0x0000022c 0x000009e0 0x500ffc1c 0x00010018 0x0000055d 0x0000055e
+2026-12-13 21:53:32.058 FOB   4082adb0: 0x500ffc1c 0x4082ae24 0x4082ae1e 0x421eaa4c 0x421ea8f8 0x421b10dc 0x421eaa41 0x0000000b
+2026-12-13 21:53:32.058 FOB   4082add0: 0x421c3418 0x421ea9f4 0x421eaa41 0x0000000c 0x00001800 0x0010180f 0x4082ae30 0x00000000
+2026-12-13 21:53:32.058 FOB   4082adf0: 0x00000006 0x421b10dc 0x421b10dc 0x4204fc7e 0x00000006 0x421b10dc 0x10101c06 0x42050354
+2026-12-13 21:53:32.058 FOB   4082ae10: 0x42049d6e 0x421ea4a0 0x00000004 0x00070004 0x421e5371 0x421eaa41 0x0000022c 0x000009e0
+2026-12-13 21:53:32.058 FOB   4082ae30: 0x000001ca 0x000001cc 0x0000022c 0x000009e0 0x500ffc1c 0x00010019 0x0000055d 0x0000055e
+2026-12-13 21:53:32.121 FOB   4082ae50: 0x000001ca 0x000001cc 0x0000022c 0x000009e0 0x500ffc1c 0x00010019 0x0000055d 0x0000055e
+2026-12-13 21:53:32.121 FOB   4082ae70: 0x00000000 0x421ea8c4 0x421c34b0 0x00110502 0x00000000 0x421eaa20 0x421c34b0 0x00000001
+2026-12-13 21:53:32.121 FOB   4082ae90: 0x00000001 0x421eaa40 0x4ff01c00 0x00000000 0x40101c00 0x00000000 0x00101c0b 0x421eaa41
+2026-12-13 21:53:32.121 FOB   4082aeb0: 0x10101c06 0x4082ae30 0x4ff01800 0x00000000 0x421e5370 0x421ea8c0 0x421c3417 0x0000000c
+2026-12-13 21:53:32.121 FOB   4082aed0: 0x00000000 0x421eaa20 0x421c34b0 0x421bbed0 0x421e5370 0x421ea8c0 0x421b1030 0x4204a1e0
+2026-12-13 21:53:32.121 FOB   4082aef0: 0x00000020 0x0000000c 0x421eaa40 0x42034100 0x421eaa24 0x4082af38 0x00000002 0x42048892
+2026-12-13 21:53:32.121 FOB   
+2026-12-13 21:53:32.121 FOB   
+2026-12-13 21:53:32.121 FOB   
+2026-12-13 21:53:32.121 FOB   ELF file SHA256: b82a9bb22
+2026-12-13 21:53:32.121 FOB   
+2026-12-13 21:53:32.121 FOB   Rebooting...
+2026-12-13 21:53:32.121 FOB   ESP-ROM:esp32c5-eco2-20250121
+2026-12-13 21:53:32.121 FOB   Build:Jan 21 2025
+2026-12-13 21:53:32.122 FOB   rst:0xc (SW_CPU),boot:0x19 (SPI_FAST_FLASH_BOOT)
+2026-12-13 21:53:32.122 FOB   Core0 Saved PC:0x4080dac6
+2026-12-13 21:53:32.122 FOB   SPI mode:DIO, clock div:1
+2026-12-13 21:53:32.124 FOB   load:0x408556b0,len:0xdfc
+2026-12-13 21:53:32.126 FOB   load:0x4084bba0,len:0xc4c
+2026-12-13 21:53:32.129 FOB   load:0x4084e5a0,len:0x2ee8
+2026-12-13 21:53:32.132 FOB   entry 0x4084bba0
+2026-12-13 21:53:37.727 FOB   SafePing Fob FOB-001 firmware 2026.12.13b
+2026-12-13 21:53:37.728 FOB   MicroPython 1.27.0
+2026-12-13 21:53:37.729 FOB   Reset cause: 2 crash
+2026-12-13 21:53:37.729 FOB   Press record: RTC memory, kept through a crash
+2026-12-13 21:53:37.729 FOB   PRESS_FOUND stage=kind boots=1
+2026-12-13 21:53:37.729 FOB   LoRa fallback on: CS 26 RST 6
+2026-12-13 21:53:37.730 FOB   Button: soft interrupt
+2026-12-13 21:53:37.731 FOB   GPS on
+2026-12-13 21:53:37.740 FOB   Sensors: pressure on, battery gauge on
+2026-12-13 21:53:37.741 FOB   LoRa acks: signed, waiting up to 1000 ms, up to 3 tries
+2026-12-13 21:53:37.994 FOB   WiFi path: p35528d1.ala.us-east-1.emqxsl.com:8883 TLS on, budget 5000 ms (join 3000 ms, ack 2000 ms)
+2026-12-13 21:53:41.082 FOB   WiFi connected
+2026-12-13 21:53:41.277 FOB   clock set by NTP, year 2026
+2026-12-13 21:53:41.397 FOB   SELF_CHECK key=ok counter=ok lora=ok gps=ok battery=ok pressure=ok wifi=ok reset=crash fw=2026.12.13b
+2026-12-13 21:53:42.698 FOB   COUNTER_JUMP from=1137 to=1145 rtc=1137 queue=0
+2026-12-13 21:53:42.698 FOB   PRESS_RESUMED kind=SILENT stage=kind taps=- down=0 hold=0 boots=1 cut=1
+2026-12-13 21:53:43.038 FOB   no GPS fix, sending without a location
+2026-12-13 21:53:43.039 FOB   SAFEPING_MSG {"type": "SILENT", "p": 98722, "cut": 1, "bat": 100, "sig": "cb55722e3b002c1fce39d09d17ef35a1756f5612dc613706632c3750cd1624b3", "t": 1997, "ctr": 1146, "id": "FOB-001", "ts": 1797220421, "v": 1}
+2026-12-13 21:53:44.494 FOB   sent SILENT ctr 1146 over WiFi, confirmed by the server
+2026-12-13 21:53:44.496 FOB   SEND_RESULT ctr=1146 kind=SILENT path=wifi result=confirmed ms=1796 reason=-
+2026-12-13 21:53:44.498 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:53:47.831 FOB   SAFEPING_MSG {"wifi": 1, "ctr": 1147, "ts": 1797220426, "v": 1, "id": "FOB-001", "type": "BOOT", "sig": "2d1d577113dcb24aedd0590d62263863b1c6be6c6869a24943bd10731556ad42", "fw": "2026.12.13b", "rst": 2, "bat": 100, "fail": 0}
+2026-12-13 21:53:49.103 FOB   sent BOOT ctr 1147 over WiFi, confirmed by the server
+2026-12-13 21:53:49.105 FOB   SEND_RESULT ctr=1147 kind=BOOT path=wifi result=confirmed ms=1273 reason=-
+2026-12-13 21:53:49.105 FOB   BOOT report confirmed
+2026-12-13 21:54:19.592 FOB   >>> [VIBRATE: one]
+2026-12-13 21:54:19.832 FOB   CANCELLED SUSPICIOUS
+2026-12-13 21:54:19.836 FOB   >>> [VIBRATE: short]
+2026-12-13 21:54:36.856 FOB   CANCELLED MEDICAL
+2026-12-13 21:54:36.860 FOB   >>> [VIBRATE: short]
+2026-12-13 21:54:45.981 FOB   >>> [VIBRATE: one]
+2026-12-13 21:54:46.297 FOB   CANCELLED SUSPICIOUS
+2026-12-13 21:54:46.302 FOB   >>> [VIBRATE: short]
+2026-12-13 21:54:54.174 FOB   CANCELLED MEDICAL
+2026-12-13 21:54:54.177 FOB   >>> [VIBRATE: short]
+2026-12-13 21:55:03.445 FOB   >>> [VIBRATE: one]
+2026-12-13 21:55:03.804 FOB   CANCELLED SUSPICIOUS
+2026-12-13 21:55:03.808 FOB   >>> [VIBRATE: short]
+2026-12-13 21:55:10.898 FOB   >>> [VIBRATE: one]
+2026-12-13 21:55:11.279 FOB   CANCELLED SUSPICIOUS
+2026-12-13 21:55:11.283 FOB   >>> [VIBRATE: short]
+2026-12-13 21:55:18.649 FOB   >>> [VIBRATE: one]
+2026-12-13 21:55:19.324 FOB   CANCELLED SUSPICIOUS
+2026-12-13 21:55:19.328 FOB   >>> [VIBRATE: short]
+2026-12-13 21:55:26.569 FOB   CANCELLED MEDICAL
+2026-12-13 21:55:26.572 FOB   >>> [VIBRATE: short]
+2026-12-13 21:55:35.379 FOB   CANCELLED MEDICAL
+2026-12-13 21:55:35.383 FOB   >>> [VIBRATE: short]
+2026-12-13 21:55:43.415 FOB   CANCELLED MEDICAL
+2026-12-13 21:55:43.419 FOB   >>> [VIBRATE: short]

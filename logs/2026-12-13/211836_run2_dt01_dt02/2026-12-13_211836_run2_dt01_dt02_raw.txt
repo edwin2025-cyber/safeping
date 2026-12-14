@@ -1,0 +1,60 @@
+# label run2_dt01_dt02  fob COM15  relay none
+2026-12-13 21:18:36.304 INFO  FOB connected on COM15
+2026-12-13 21:18:36.577 FOB   WiFi not connected yet, will retry in the background
+2026-12-13 21:18:36.692 FOB   SELF_CHECK key=ok counter=ok lora=ok gps=ok battery=ok pressure=ok wifi=fail reset=power_on fw=2026.12.13a
+2026-12-13 21:18:39.393 FOB   COUNTER_JUMP from=938 to=946 rtc=- queue=0
+2026-12-13 21:18:39.487 FOB   SAFEPING_MSG {"wifi": 0, "type": "BOOT", "fail": 0, "rst": 1, "fw": "2026.12.13a", "sig": "58e6f6871a8a96e629a2f1df8744d65a72ec67cfd7af3aa66239373b7a68bd0d", "ctr": 947, "id": "FOB-001", "bat": 100, "v": 1}
+2026-12-13 21:18:39.488 FOB   clock not set, WiFi skipped (TLS needs the date)
+2026-12-13 21:18:39.488 FOB   falling back to LoRa: clock_not_set
+2026-12-13 21:18:39.488 FOB   WiFi problem: the clock is not set yet, and the secure connection needs the date
+2026-12-13 21:18:41.317 FOB   LoRa failed: the radio never finished sending (timeout)
+2026-12-13 21:18:41.317 FOB   LoRa check: version 0x12, mode 0x81
+2026-12-13 21:18:41.318 FOB   LoRa: setting the radio up again and trying once more
+2026-12-13 21:18:42.996 FOB   LoRa failed: the radio never finished sending (timeout)
+2026-12-13 21:18:42.996 FOB   LoRa check: version 0x12, mode 0x81
+2026-12-13 21:18:42.997 FOB   NOT SENT BOOT ctr 947
+2026-12-13 21:18:42.999 FOB   SEND_RESULT ctr=947 kind=BOOT path=none result=failed ms=3511 reason=clock_not_set
+2026-12-13 21:18:42.999 FOB   BOOT report not confirmed
+2026-12-13 21:18:43.001 FOB   RETRY_QUEUED ctr=947 kind=BOOT reason=clock_not_set queue=1 dropped=-
+2026-12-13 21:19:01.862 INFO  Fob disconnected, retrying quietly
+2026-12-13 21:19:03.864 INFO  Fob reconnected
+2026-12-13 21:19:06.936 FOB   SafePing Fob FOB-001 firmware 2026.12.13a
+2026-12-13 21:19:06.936 FOB   MicroPython 1.27.0
+2026-12-13 21:19:06.936 FOB   Reset cause: 1 power_on
+2026-12-13 21:19:06.936 FOB   Press record: RTC memory, kept through a crash
+2026-12-13 21:19:06.936 FOB   LoRa fallback on: CS 26 RST 6
+2026-12-13 21:19:06.936 FOB   Button: soft interrupt
+2026-12-13 21:19:06.938 FOB   GPS on
+2026-12-13 21:19:06.948 FOB   Sensors: pressure on, battery gauge on
+2026-12-13 21:19:06.948 FOB   LoRa acks: signed, waiting up to 1000 ms, up to 3 tries
+2026-12-13 21:19:07.202 FOB   WiFi path: p35528d1.ala.us-east-1.emqxsl.com:8883 TLS on, budget 5000 ms (join 3000 ms, ack 2000 ms)
+2026-12-13 21:19:09.035 FOB   WiFi connected
+2026-12-13 21:19:09.229 FOB   clock set by NTP, year 2026
+2026-12-13 21:19:09.342 FOB   SELF_CHECK key=ok counter=ok lora=ok gps=ok battery=ok pressure=ok wifi=ok reset=power_on fw=2026.12.13a
+2026-12-13 21:19:10.363 FOB   RETRY_QUEUED ctr=947 kind=BOOT age_s=0 reason=resumed_after_reboot queue=1
+2026-12-13 21:19:10.803 FOB   COUNTER_JUMP from=947 to=955 rtc=- queue=1
+2026-12-13 21:19:11.017 FOB   SAFEPING_MSG {"wifi": 1, "ctr": 956, "ts": 1797218349, "v": 1, "id": "FOB-001", "type": "BOOT", "sig": "d3673726768837c6d4a582a0a39add9327bce9f3fd137f0e7cfa8eb828627436", "fw": "2026.12.13a", "rst": 1, "bat": 100, "fail": 0}
+2026-12-13 21:19:12.231 FOB   sent BOOT ctr 956 over WiFi, confirmed by the server
+2026-12-13 21:19:12.232 FOB   SEND_RESULT ctr=956 kind=BOOT path=wifi result=confirmed ms=1214 reason=-
+2026-12-13 21:19:12.233 FOB   BOOT report confirmed
+2026-12-13 21:19:12.258 FOB   RETRY_TRY ctr=947 kind=BOOT try=1 age_s=1
+2026-12-13 21:19:13.777 FOB   sent BOOT ctr 947 over WiFi, confirmed by the server
+2026-12-13 21:19:13.778 FOB   SEND_RESULT ctr=947 kind=BOOT path=wifi result=confirmed ms=1518 reason=- try=1
+2026-12-13 21:19:13.780 FOB   RETRY_DONE ctr=947 kind=BOOT try=1 path=wifi reason=-
+2026-12-13 21:19:21.665 FOB   >>> [VIBRATE: one]
+2026-12-13 21:19:23.994 FOB   no GPS fix, sending without a location
+2026-12-13 21:19:23.996 FOB   SAFEPING_MSG {"type": "SUSPICIOUS", "p": 98669, "bat": 100, "sig": "02844972edb929ce2b7d73fa80c5da1fe4b0969d310a336ab8182e95aa906cd6", "t": 2196, "ctr": 957, "ts": 1797218362, "v": 1, "id": "FOB-001"}
+2026-12-13 21:19:25.273 FOB   sent SUSPICIOUS ctr 957 over WiFi, confirmed by the server
+2026-12-13 21:19:25.274 FOB   SEND_RESULT ctr=957 kind=SUSPICIOUS path=wifi result=confirmed ms=1603 reason=-
+2026-12-13 21:19:25.275 FOB   HELP_LISTEN ctr=957 kind=SUSPICIOUS ms=120000
+2026-12-13 21:19:25.279 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:19:47.554 FOB   HELP listen error: -113
+2026-12-13 21:19:47.554 FOB   HELP_LISTEN_END reason=connection_lost
+2026-12-13 21:20:37.934 FOB   no GPS fix, sending without a location
+2026-12-13 21:20:37.936 FOB   SAFEPING_MSG {"type": "STATUS", "p": 98678, "bat": 100, "sig": "44f62f6bba277bfc221dc47e95168f863bf3bec136dd61cd2c4443bfb0b2ef85", "t": 2207, "ctr": 958, "ts": 1797218436, "v": 1, "id": "FOB-001"}
+2026-12-13 21:20:39.162 FOB   sent STATUS ctr 958 over WiFi, confirmed by the server
+2026-12-13 21:20:39.163 FOB   SEND_RESULT ctr=958 kind=STATUS path=wifi result=confirmed ms=1576 reason=-
+2026-12-13 21:20:39.165 FOB   HELP_LISTEN again for ctr 957
+2026-12-13 21:20:39.168 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:21:25.288 FOB   HELP_TIMEOUT ctr=957 ms=120000
+2026-12-13 21:21:25.294 FOB   HELP_LISTEN_END reason=done

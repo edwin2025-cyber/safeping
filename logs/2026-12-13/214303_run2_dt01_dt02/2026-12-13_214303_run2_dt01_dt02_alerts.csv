@@ -1,0 +1,6 @@
+ctr,type,fob_time,fob_result,relay_time,received,delay_s,lat,lon,acc_m,lat_deg,lon_deg,rssi_dbm,snr_db,same_message,lora_retry,p_pa,t_c,bat_pct,confirmed,ack_try,path,result,ms,reason,retry_tries,retry_result,help_ms
+1062,STATUS,2026-12-13 21:43:10.753,WiFi,,,,,,,,,,,,,98687,21.21,100,yes,,wifi,confirmed,1708,-,,,
+1063,STATUS,2026-12-13 21:43:24.183,WiFi,,,,,,,,,,,,,98690,21.11,100,yes,,wifi,confirmed,1562,-,,,
+1064,STATUS,2026-12-13 21:43:34.423,WiFi,,,,,,,,,,,,,98688,21.03,100,yes,,wifi,confirmed,1690,-,,,
+1065,SUSPICIOUS,2026-12-13 21:43:47.453,WiFi,,,,,,,,,,,,,98678,20.97,100,yes,,wifi,confirmed,2711,-,,,
+1066,MEDICAL,2026-12-13 21:43:56.933,WiFi,,,,,,,,,,,,,98688,20.91,100,yes,,wifi,confirmed,1704,-,,,

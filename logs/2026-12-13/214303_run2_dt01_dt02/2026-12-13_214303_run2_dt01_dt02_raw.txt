@@ -1,0 +1,31 @@
+# label run2_dt01_dt02  fob COM15  relay none
+2026-12-13 21:43:03.613 INFO  FOB connected on COM15
+2026-12-13 21:43:04.915 FOB   sent BOOT ctr 1061 over WiFi, confirmed by the server
+2026-12-13 21:43:04.916 FOB   SEND_RESULT ctr=1061 kind=BOOT path=wifi result=confirmed ms=1310 reason=-
+2026-12-13 21:43:04.916 FOB   BOOT report confirmed
+2026-12-13 21:43:10.753 FOB   no GPS fix, sending without a location
+2026-12-13 21:43:10.753 FOB   SAFEPING_MSG {"type": "STATUS", "p": 98687, "bat": 100, "sig": "6cfb154c0a101bbf4a59db04e7b7f3d3e70903510aa881f1da6df6ab520f130a", "t": 2121, "ctr": 1062, "ts": 1797219789, "v": 1, "id": "FOB-001"}
+2026-12-13 21:43:12.022 FOB   sent STATUS ctr 1062 over WiFi, confirmed by the server
+2026-12-13 21:43:12.024 FOB   SEND_RESULT ctr=1062 kind=STATUS path=wifi result=confirmed ms=1708 reason=-
+2026-12-13 21:43:12.027 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:43:24.181 FOB   no GPS fix, sending without a location
+2026-12-13 21:43:24.183 FOB   SAFEPING_MSG {"type": "STATUS", "p": 98690, "bat": 100, "sig": "1089f2480c35c9d90861f34b18bd7acdf6b019a6c9aa0b6002e9d032cb514fa8", "t": 2111, "ctr": 1063, "ts": 1797219803, "v": 1, "id": "FOB-001"}
+2026-12-13 21:43:25.292 FOB   sent STATUS ctr 1063 over WiFi, confirmed by the server
+2026-12-13 21:43:25.293 FOB   SEND_RESULT ctr=1063 kind=STATUS path=wifi result=confirmed ms=1562 reason=-
+2026-12-13 21:43:25.297 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:43:34.421 FOB   no GPS fix, sending without a location
+2026-12-13 21:43:34.423 FOB   SAFEPING_MSG {"type": "STATUS", "p": 98688, "bat": 100, "sig": "bcc1e8bbd01d9c7d1e86b9ee6aaaaaa4cfbcb5c791de6663b4ef7d9b4f08c6b4", "t": 2103, "ctr": 1064, "ts": 1797219813, "v": 1, "id": "FOB-001"}
+2026-12-13 21:43:35.635 FOB   sent STATUS ctr 1064 over WiFi, confirmed by the server
+2026-12-13 21:43:35.637 FOB   SEND_RESULT ctr=1064 kind=STATUS path=wifi result=confirmed ms=1690 reason=-
+2026-12-13 21:43:35.640 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:43:43.992 FOB   >>> [VIBRATE: one]
+2026-12-13 21:43:47.450 FOB   no GPS fix, sending without a location
+2026-12-13 21:43:47.453 FOB   SAFEPING_MSG {"type": "SUSPICIOUS", "p": 98678, "bat": 100, "sig": "77065172966dc4f72f2d9fce0aab71477a108dafa01b98f2e7b99368ad344ea1", "t": 2097, "ctr": 1065, "ts": 1797219826, "v": 1, "id": "FOB-001"}
+2026-12-13 21:43:48.712 FOB   sent SUSPICIOUS ctr 1065 over WiFi, confirmed by the server
+2026-12-13 21:43:48.714 FOB   SEND_RESULT ctr=1065 kind=SUSPICIOUS path=wifi result=confirmed ms=2711 reason=-
+2026-12-13 21:43:48.718 FOB   >>> [VIBRATE: ok]
+2026-12-13 21:43:56.931 FOB   no GPS fix, sending without a location
+2026-12-13 21:43:56.933 FOB   SAFEPING_MSG {"type": "MEDICAL", "p": 98688, "bat": 100, "sig": "a1af79f9d4ddae20c2102388c662e71fa683f6f63414378100283698fb124da9", "t": 2091, "ctr": 1066, "ts": 1797219836, "v": 1, "id": "FOB-001"}
+2026-12-13 21:43:58.471 FOB   sent MEDICAL ctr 1066 over WiFi, confirmed by the server
+2026-12-13 21:43:58.472 FOB   SEND_RESULT ctr=1066 kind=MEDICAL path=wifi result=confirmed ms=1704 reason=-
+2026-12-13 21:43:58.476 FOB   >>> [VIBRATE: ok]

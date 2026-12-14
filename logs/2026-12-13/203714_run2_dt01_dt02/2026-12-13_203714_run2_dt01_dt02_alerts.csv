@@ -1,0 +1,5 @@
+ctr,type,fob_time,fob_result,relay_time,received,delay_s,lat,lon,acc_m,lat_deg,lon_deg,rssi_dbm,snr_db,same_message,lora_retry,p_pa,t_c,bat_pct,confirmed,ack_try,path,result,ms,reason,retry_tries,retry_result,help_ms
+880,STATUS,2026-12-13 20:40:08.622,WiFi,,,,,,,,,,,,,98799,22.96,100,yes,,wifi,confirmed,1679,-,,,
+881,SUSPICIOUS,2026-12-13 20:40:25.073,WiFi,,,,,,,,,,,,,98800,22.97,100,yes,,wifi,confirmed,1211,-,,,60039
+882,SUSPICIOUS,2026-12-13 20:41:54.072,NOT SENT,,,,,,,,,,,,yes,98796,22.77,100,no,,none,failed,8566,connect_failed,1,got through,
+883,MEDICAL,2026-12-13 20:45:47.963,WiFi,,,,,,,,,,,,,98782,21.90,100,yes,,wifi,confirmed,1558,-,,,

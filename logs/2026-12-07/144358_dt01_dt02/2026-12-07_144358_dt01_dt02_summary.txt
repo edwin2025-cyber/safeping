@@ -1,0 +1,50 @@
+SafePing field test summary
+label: dt01_dt02
+start: 2026-12-07 14:43:58.107
+end:   2026-12-07 15:11:32.768
+length: 1655 s
+
+Fob alerts printed:          33
+  sent over WiFi:            33
+  sent over LoRa:            0
+  not sent (Fob said so):    0
+  cancelled taps:            11
+  LoRa had a problem:        0
+  with a GPS position:       0
+Relay received (of LoRa):    unknown (Relay not logged, use --relay)
+Confirmed:                   33 of 33  (WiFi 33, LoRa 0)
+  LoRa needed a resend:      0
+  NOT confirmed:             0
+  not confirmed but Relay had it (ack lost): 0
+WiFi not used, by reason:    none
+Duplicates at the Relay:     0
+Fake or wrong acks rejected: 0
+LOST (sent, never heard):    0
+Relay only (not in Fob log): 0
+Changed on the way:          0
+Not-SafePing packets heard:  0
+
+Send time (ms):  min 1120  max 2976  avg 1520
+  (from SEND_RESULT: the send decision to the result, after any cancel window.)
+Signal (dBm):  none
+SNR (dB):      none
+Fob print to Relay print (s): none
+  (laptop clock for both. Starts when the Fob prints, after any cancel window.)
+
+Self-check 1:                all passed  (wifi ok, reset power_on, fw 2026.11.15a)
+Self-check 2:                all passed  (wifi ok, reset crash, fw 2026.11.15a)
+Self-check 3:                all passed  (wifi ok, reset crash, fw 2026.11.15a)
+Self-check 4:                all passed  (wifi ok, reset crash, fw 2026.11.15a)
+Boot reports:                4 made, 4 confirmed
+  stopped by a press, sent later: 1  (ctr 678)
+  stopped by a press, not sent yet: 0
+Retry queue:                 0 queued
+  tries:                     0
+  got through:               0
+  gave up:                   0
+  still waiting at the end:  0
+  stopped by a press:        0
+Help received (WiFi):        3  (ctr 637, 638, 639)
+  ms after the confirm:      min 18657  max 41531  avg 30193
+  stopped listening (2 min): 17
+  wrong help messages ignored: 0

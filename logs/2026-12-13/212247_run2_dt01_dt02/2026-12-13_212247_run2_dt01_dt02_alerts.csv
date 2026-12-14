@@ -1,0 +1,4 @@
+ctr,type,fob_time,fob_result,relay_time,received,delay_s,lat,lon,acc_m,lat_deg,lon_deg,rssi_dbm,snr_db,same_message,lora_retry,p_pa,t_c,bat_pct,confirmed,ack_try,path,result,ms,reason,retry_tries,retry_result,help_ms
+968,SUSPICIOUS,2026-12-13 21:23:08.235,WiFi,,,,,,,,,,,,,98683,22.07,100,yes,,wifi,confirmed,1387,-,,,
+969,SUSPICIOUS,2026-12-13 21:23:20.025,WiFi,,,,,,,,,,,,,98679,22.03,100,yes,,wifi,confirmed,1516,-,,,
+970,STATUS,2026-12-13 21:23:31.306,WiFi,,,,,,,,,,,,,98679,22.01,100,yes,,wifi,confirmed,1423,-,,,
